@@ -1,0 +1,1001 @@
+patient_id,age,gender,primary_condition,admission_type,length_of_stay_days,prior_admissions_12m,discharge_destination,admission_date,readmitted_30d,data_type_note
+P00001,24.0,Male,Respiratory,Emergency,4.0,1,Home,2025-05-21,0,SYNTHETIC_DEMO_DATA
+P00002,74.0,Male,Unknown,Elective,4.0,1,Home,2025-10-03,0,SYNTHETIC_DEMO_DATA
+P00003,65.0,Male,Hypertension,Urgent,7.0,2,Home,2025-06-23,0,SYNTHETIC_DEMO_DATA
+P00004,50.0,Male,Hypertension,Urgent,18.0,0,Home,2025-08-29,0,SYNTHETIC_DEMO_DATA
+P00005,49.0,Male,Unknown,Emergency,5.0,0,Home,2025-08-12,0,SYNTHETIC_DEMO_DATA
+P00006,80.0,Male,Unknown,Emergency,12.0,0,Home,2025-06-19,1,SYNTHETIC_DEMO_DATA
+P00007,24.0,Female,Respiratory,Urgent,3.0,0,Home,2025-02-12,0,SYNTHETIC_DEMO_DATA
+P00008,54.0,Male,Hypertension,Urgent,1.0,0,Other facility,2025-04-17,0,SYNTHETIC_DEMO_DATA
+P00009,32.0,Male,Diabetes,Elective,2.0,2,Home,2025-12-09,0,SYNTHETIC_DEMO_DATA
+P00010,24.0,Female,Respiratory,Elective,3.0,0,Rehabilitation,2025-07-09,0,SYNTHETIC_DEMO_DATA
+P00011,56.0,Female,Diabetes,Emergency,12.0,1,Home,2025-08-21,0,SYNTHETIC_DEMO_DATA
+P00012,89.0,Male,Diabetes,Emergency,4.0,1,Home,2025-04-05,0,SYNTHETIC_DEMO_DATA
+P00013,71.0,Female,Heart Disease,Emergency,8.0,0,Home,2025-09-15,0,SYNTHETIC_DEMO_DATA
+P00014,73.0,Female,Respiratory,Emergency,3.0,0,Home,2025-06-27,1,SYNTHETIC_DEMO_DATA
+P00015,70.0,Female,Unknown,Emergency,2.0,1,Home,2025-03-21,0,SYNTHETIC_DEMO_DATA
+P00016,75.0,Female,Hypertension,Urgent,1.0,1,Other facility,2025-02-23,0,SYNTHETIC_DEMO_DATA
+P00017,55.0,Female,Diabetes,Emergency,12.0,0,Home,2025-05-25,0,SYNTHETIC_DEMO_DATA
+P00018,27.0,Male,Unknown,Emergency,9.0,1,Home,2025-07-26,0,SYNTHETIC_DEMO_DATA
+P00019,79.0,Female,Diabetes,Elective,4.0,0,Home,2025-04-13,0,SYNTHETIC_DEMO_DATA
+P00020,50.0,Male,Diabetes,Emergency,3.0,0,Home,2025-03-31,0,SYNTHETIC_DEMO_DATA
+P00021,54.0,Male,Hypertension,Emergency,4.0,1,Home,2025-04-09,0,SYNTHETIC_DEMO_DATA
+P00022,45.0,Female,Heart Disease,Elective,1.0,0,Home,2025-04-18,1,SYNTHETIC_DEMO_DATA
+P00023,31.0,Female,Unknown,Emergency,5.0,3,Home,2025-09-27,0,SYNTHETIC_DEMO_DATA
+P00024,85.0,Male,Respiratory,Elective,9.0,1,Home,2025-07-02,1,SYNTHETIC_DEMO_DATA
+P00025,75.0,Female,Respiratory,Urgent,9.0,0,Home,2025-06-21,0,SYNTHETIC_DEMO_DATA
+P00026,65.0,Female,Diabetes,Emergency,1.0,1,Home,2025-03-01,0,SYNTHETIC_DEMO_DATA
+P00027,47.0,Male,Hypertension,Urgent,8.0,2,Home,2025-07-18,0,SYNTHETIC_DEMO_DATA
+P00028,78.0,Other,Hypertension,Urgent,1.0,0,Home,2025-12-18,0,SYNTHETIC_DEMO_DATA
+P00029,57.0,Male,Diabetes,Urgent,1.0,1,Home,2025-09-30,0,SYNTHETIC_DEMO_DATA
+P00030,50.0,Female,Hypertension,Elective,8.0,1,Home,2025-06-13,0,SYNTHETIC_DEMO_DATA
+P00031,50.0,Male,Hypertension,Elective,3.0,0,Home,2025-04-23,0,SYNTHETIC_DEMO_DATA
+P00032,34.0,Male,Diabetes,Elective,7.0,1,Home,2025-05-09,0,SYNTHETIC_DEMO_DATA
+P00033,24.0,Female,Heart Disease,Elective,7.0,1,Home,2025-01-10,0,SYNTHETIC_DEMO_DATA
+P00034,58.0,Male,Respiratory,Emergency,6.0,1,Home,2025-01-11,0,SYNTHETIC_DEMO_DATA
+P00035,82.0,Female,Diabetes,Urgent,4.0,1,Home,2025-10-11,0,SYNTHETIC_DEMO_DATA
+P00036,22.0,Female,Heart Disease,Elective,1.0,2,Home,2025-11-04,0,SYNTHETIC_DEMO_DATA
+P00037,80.0,Male,Respiratory,Elective,3.0,1,Home,2025-12-20,0,SYNTHETIC_DEMO_DATA
+P00038,78.0,Female,Respiratory,Emergency,9.0,1,Home,2025-08-17,0,SYNTHETIC_DEMO_DATA
+P00039,38.0,Female,Unknown,Emergency,7.0,1,Home,2025-12-06,0,SYNTHETIC_DEMO_DATA
+P00040,64.0,Male,Hypertension,Elective,3.0,1,Home,2025-06-01,0,SYNTHETIC_DEMO_DATA
+P00041,30.0,Other,Unknown,Elective,3.0,1,Home,2025-04-03,0,SYNTHETIC_DEMO_DATA
+P00042,73.0,Male,Hypertension,Emergency,6.0,0,Other facility,2025-03-31,0,SYNTHETIC_DEMO_DATA
+P00043,69.0,Male,Hypertension,Emergency,4.0,0,Home,2025-03-28,0,SYNTHETIC_DEMO_DATA
+P00044,43.0,Other,Diabetes,Emergency,3.0,1,Home,2025-09-29,0,SYNTHETIC_DEMO_DATA
+P00045,22.0,Female,Hypertension,Elective,5.0,0,Home,2025-01-04,0,SYNTHETIC_DEMO_DATA
+P00046,88.0,Female,Hypertension,Emergency,5.0,0,Home,2025-12-12,0,SYNTHETIC_DEMO_DATA
+P00047,50.0,Female,Hypertension,Urgent,2.0,0,Home,2025-10-10,0,SYNTHETIC_DEMO_DATA
+P00048,83.0,Female,Respiratory,Emergency,5.0,1,Home,2025-05-19,0,SYNTHETIC_DEMO_DATA
+P00049,67.0,Male,Hypertension,Emergency,5.0,0,Home,2025-09-14,1,SYNTHETIC_DEMO_DATA
+P00050,74.0,Female,Hypertension,Emergency,4.0,1,Home,2025-02-19,0,SYNTHETIC_DEMO_DATA
+P00051,54.0,Female,Diabetes,Elective,2.0,1,Home,2025-06-07,0,SYNTHETIC_DEMO_DATA
+P00052,32.0,Female,Hypertension,Elective,3.0,0,Rehabilitation,2025-02-09,0,SYNTHETIC_DEMO_DATA
+P00053,44.0,Female,Hypertension,Elective,2.0,0,Home,2025-02-10,0,SYNTHETIC_DEMO_DATA
+P00054,52.0,Male,Hypertension,Urgent,5.0,0,Home,2025-01-03,1,SYNTHETIC_DEMO_DATA
+P00055,54.0,Female,Hypertension,Emergency,1.0,0,Home,2025-10-18,1,SYNTHETIC_DEMO_DATA
+P00056,21.0,Female,Respiratory,Elective,10.0,0,Rehabilitation,2025-09-29,0,SYNTHETIC_DEMO_DATA
+P00057,54.0,Female,Unknown,Emergency,9.0,0,Home,2025-11-22,1,SYNTHETIC_DEMO_DATA
+P00058,54.0,Male,Heart Disease,Emergency,5.0,1,Other facility,2025-12-25,0,SYNTHETIC_DEMO_DATA
+P00059,72.0,Male,Heart Disease,Emergency,7.0,1,Rehabilitation,2025-12-19,0,SYNTHETIC_DEMO_DATA
+P00060,67.0,Male,Unknown,Emergency,7.0,1,Home,2025-12-29,0,SYNTHETIC_DEMO_DATA
+P00061,85.0,Female,Unknown,Elective,4.0,2,Home,2025-01-06,0,SYNTHETIC_DEMO_DATA
+P00062,72.0,Female,Heart Disease,Elective,3.0,1,Home,2025-10-14,0,SYNTHETIC_DEMO_DATA
+P00063,44.0,Male,Unknown,Elective,3.0,1,Home,2025-09-21,0,SYNTHETIC_DEMO_DATA
+P00064,88.0,Male,Unknown,Elective,10.0,0,Home,2025-03-01,0,SYNTHETIC_DEMO_DATA
+P00065,47.0,Male,Respiratory,Elective,2.0,0,Rehabilitation,2025-02-19,0,SYNTHETIC_DEMO_DATA
+P00066,41.0,Male,Hypertension,Emergency,2.0,1,Home,2025-12-23,0,SYNTHETIC_DEMO_DATA
+P00067,84.0,Male,Diabetes,Emergency,7.0,1,Home,2025-11-19,0,SYNTHETIC_DEMO_DATA
+P00068,45.0,Female,Diabetes,Emergency,7.0,0,Home,2025-04-30,0,SYNTHETIC_DEMO_DATA
+P00069,23.0,Female,Hypertension,Elective,3.0,0,Home,2025-01-28,0,SYNTHETIC_DEMO_DATA
+P00070,52.0,Male,Heart Disease,Urgent,4.0,2,Rehabilitation,2025-05-02,0,SYNTHETIC_DEMO_DATA
+P00071,76.0,Female,Hypertension,Emergency,6.0,1,Home,2025-01-02,0,SYNTHETIC_DEMO_DATA
+P00072,31.0,Male,Heart Disease,Elective,1.0,0,Home,2025-09-08,0,SYNTHETIC_DEMO_DATA
+P00073,51.0,Female,Heart Disease,Elective,9.0,1,Rehabilitation,2025-05-19,0,SYNTHETIC_DEMO_DATA
+P00074,27.0,Male,Unknown,Urgent,6.0,0,Rehabilitation,2025-01-18,0,SYNTHETIC_DEMO_DATA
+P00075,68.0,Male,Diabetes,Elective,5.0,1,Home,2025-12-24,0,SYNTHETIC_DEMO_DATA
+P00076,52.0,Male,Diabetes,Elective,6.0,2,Home,2025-10-29,1,SYNTHETIC_DEMO_DATA
+P00077,42.0,Male,Respiratory,Elective,5.0,2,Home,2025-11-27,0,SYNTHETIC_DEMO_DATA
+P00078,34.0,Male,Unknown,Urgent,4.0,1,Home,2025-12-31,1,SYNTHETIC_DEMO_DATA
+P00079,59.0,Male,Unknown,Emergency,4.0,1,Home,2025-01-06,1,SYNTHETIC_DEMO_DATA
+P00080,66.0,Female,Unknown,Urgent,1.0,1,Home,2025-10-10,0,SYNTHETIC_DEMO_DATA
+P00081,86.0,Male,Unknown,Emergency,13.0,0,Rehabilitation,2025-10-15,0,SYNTHETIC_DEMO_DATA
+P00082,49.0,Male,Hypertension,Urgent,4.0,1,Home,2025-10-13,0,SYNTHETIC_DEMO_DATA
+P00083,29.0,Female,Hypertension,Emergency,12.0,0,Rehabilitation,2025-04-07,0,SYNTHETIC_DEMO_DATA
+P00084,78.0,Female,Hypertension,Emergency,4.0,1,Rehabilitation,2025-05-23,0,SYNTHETIC_DEMO_DATA
+P00085,63.0,Male,Heart Disease,Emergency,2.0,0,Home,2025-12-06,1,SYNTHETIC_DEMO_DATA
+P00086,69.0,Male,Unknown,Emergency,9.0,0,Home,2025-01-25,0,SYNTHETIC_DEMO_DATA
+P00087,25.0,Female,Hypertension,Emergency,5.0,0,Home,2025-08-22,0,SYNTHETIC_DEMO_DATA
+P00088,40.0,Female,Heart Disease,Emergency,16.0,2,Home,2025-10-17,0,SYNTHETIC_DEMO_DATA
+P00089,74.0,Female,Hypertension,Emergency,2.0,0,Home,2025-10-19,0,SYNTHETIC_DEMO_DATA
+P00090,78.0,Female,Diabetes,Emergency,9.0,1,Home,2025-08-06,0,SYNTHETIC_DEMO_DATA
+P00091,49.0,Male,Diabetes,Elective,9.0,1,Home,2025-10-07,1,SYNTHETIC_DEMO_DATA
+P00092,76.0,Female,Diabetes,Urgent,6.0,0,Home,2025-11-28,0,SYNTHETIC_DEMO_DATA
+P00093,79.0,Female,Unknown,Elective,9.0,2,Home,2025-10-07,0,SYNTHETIC_DEMO_DATA
+P00094,46.0,Male,Hypertension,Emergency,4.0,1,Home,2025-02-12,0,SYNTHETIC_DEMO_DATA
+P00095,54.0,Female,Unknown,Emergency,2.0,0,Home,2025-03-31,0,SYNTHETIC_DEMO_DATA
+P00096,39.0,Female,Respiratory,Urgent,3.0,1,Home,2025-04-22,0,SYNTHETIC_DEMO_DATA
+P00097,35.0,Male,Diabetes,Emergency,4.0,0,Rehabilitation,2025-05-06,0,SYNTHETIC_DEMO_DATA
+P00098,67.0,Male,Diabetes,Emergency,7.0,2,Rehabilitation,2025-05-12,0,SYNTHETIC_DEMO_DATA
+P00099,64.0,Other,Unknown,Urgent,2.0,1,Home,2025-03-22,0,SYNTHETIC_DEMO_DATA
+P00100,28.0,Male,Hypertension,Urgent,3.0,2,Home,2025-09-07,0,SYNTHETIC_DEMO_DATA
+P00101,78.0,Female,Unknown,Emergency,2.0,0,Home,2025-02-10,0,SYNTHETIC_DEMO_DATA
+P00102,32.0,Male,Diabetes,Elective,7.0,0,Home,2025-10-15,0,SYNTHETIC_DEMO_DATA
+P00103,76.0,Male,Respiratory,Emergency,12.0,2,Home,2025-08-29,1,SYNTHETIC_DEMO_DATA
+P00104,18.0,Male,Unknown,Elective,2.0,0,Home,2025-12-17,0,SYNTHETIC_DEMO_DATA
+P00105,76.0,Male,Hypertension,Emergency,6.0,1,Rehabilitation,2025-01-03,0,SYNTHETIC_DEMO_DATA
+P00106,75.0,Male,Hypertension,Emergency,8.0,0,Home,2025-04-18,0,SYNTHETIC_DEMO_DATA
+P00107,74.0,Male,Unknown,Elective,3.0,3,Home,2025-11-24,0,SYNTHETIC_DEMO_DATA
+P00108,66.0,Female,Hypertension,Emergency,1.0,0,Other facility,2025-06-30,0,SYNTHETIC_DEMO_DATA
+P00109,52.0,Male,Hypertension,Elective,9.0,1,Home,2025-07-24,0,SYNTHETIC_DEMO_DATA
+P00110,69.0,Female,Hypertension,Emergency,1.0,0,Home,2025-01-11,0,SYNTHETIC_DEMO_DATA
+P00111,38.0,Male,Hypertension,Urgent,10.0,3,Rehabilitation,2025-10-06,0,SYNTHETIC_DEMO_DATA
+P00112,74.0,Male,Respiratory,Urgent,2.0,2,Home,2025-04-03,0,SYNTHETIC_DEMO_DATA
+P00113,58.0,Male,Respiratory,Elective,1.0,1,Home,2025-12-18,0,SYNTHETIC_DEMO_DATA
+P00114,51.0,Other,Hypertension,Elective,3.0,1,Home,2025-05-17,0,SYNTHETIC_DEMO_DATA
+P00115,54.0,Female,Unknown,Emergency,4.0,2,Rehabilitation,2025-03-10,0,SYNTHETIC_DEMO_DATA
+P00116,59.0,Male,Diabetes,Elective,4.0,0,Home,2025-08-05,0,SYNTHETIC_DEMO_DATA
+P00117,20.0,Male,Diabetes,Emergency,6.0,0,Home,2025-06-24,0,SYNTHETIC_DEMO_DATA
+P00118,28.0,Female,Heart Disease,Urgent,5.0,3,Home,2025-06-21,0,SYNTHETIC_DEMO_DATA
+P00119,35.0,Female,Unknown,Urgent,12.0,0,Home,2025-12-13,0,SYNTHETIC_DEMO_DATA
+P00120,26.0,Female,Diabetes,Urgent,4.0,2,Home,2025-05-14,0,SYNTHETIC_DEMO_DATA
+P00121,50.0,Male,Diabetes,Urgent,5.0,1,Home,2025-05-26,0,SYNTHETIC_DEMO_DATA
+P00122,66.0,Female,Heart Disease,Urgent,5.0,0,Home,2025-08-16,1,SYNTHETIC_DEMO_DATA
+P00123,65.0,Other,Unknown,Emergency,1.0,0,Home,2025-03-04,0,SYNTHETIC_DEMO_DATA
+P00124,52.0,Female,Diabetes,Urgent,1.0,0,Home,2025-10-30,0,SYNTHETIC_DEMO_DATA
+P00125,80.0,Male,Hypertension,Elective,4.0,0,Home,2025-03-25,0,SYNTHETIC_DEMO_DATA
+P00126,59.0,Female,Respiratory,Emergency,5.0,3,Home,2025-03-30,0,SYNTHETIC_DEMO_DATA
+P00127,23.0,Male,Unknown,Elective,1.0,0,Home,2025-01-04,0,SYNTHETIC_DEMO_DATA
+P00128,73.0,Female,Diabetes,Emergency,12.0,0,Home,2025-05-06,0,SYNTHETIC_DEMO_DATA
+P00129,59.0,Male,Diabetes,Emergency,6.0,1,Rehabilitation,2025-08-01,1,SYNTHETIC_DEMO_DATA
+P00130,64.0,Male,Hypertension,Emergency,4.0,3,Other facility,2025-09-15,1,SYNTHETIC_DEMO_DATA
+P00131,59.0,Male,Hypertension,Emergency,5.0,1,Home,2025-11-24,0,SYNTHETIC_DEMO_DATA
+P00132,58.0,Male,Unknown,Elective,3.0,0,Home,2025-10-11,0,SYNTHETIC_DEMO_DATA
+P00133,24.0,Female,Heart Disease,Urgent,5.0,1,Home,2025-04-28,0,SYNTHETIC_DEMO_DATA
+P00134,58.0,Female,Respiratory,Elective,5.0,1,Home,2025-10-29,0,SYNTHETIC_DEMO_DATA
+P00135,76.0,Female,Unknown,Elective,9.0,2,Home,2025-03-13,0,SYNTHETIC_DEMO_DATA
+P00136,40.0,Female,Hypertension,Emergency,4.0,1,Rehabilitation,2025-03-18,1,SYNTHETIC_DEMO_DATA
+P00137,62.0,Male,Hypertension,Emergency,1.0,3,Home,2025-05-11,1,SYNTHETIC_DEMO_DATA
+P00138,20.0,Male,Unknown,Emergency,2.0,0,Home,2025-07-16,0,SYNTHETIC_DEMO_DATA
+P00139,43.0,Male,Hypertension,Urgent,3.0,2,Other facility,2025-03-16,0,SYNTHETIC_DEMO_DATA
+P00140,49.0,Male,Respiratory,Emergency,1.0,0,Home,2025-11-25,0,SYNTHETIC_DEMO_DATA
+P00141,89.0,Male,Respiratory,Elective,2.0,1,Home,2025-04-09,0,SYNTHETIC_DEMO_DATA
+P00142,33.0,Male,Diabetes,Elective,2.0,0,Home,2025-05-24,0,SYNTHETIC_DEMO_DATA
+P00143,38.0,Female,Hypertension,Elective,3.0,2,Home,2025-08-09,0,SYNTHETIC_DEMO_DATA
+P00144,47.0,Female,Diabetes,Urgent,6.0,0,Rehabilitation,2025-06-06,0,SYNTHETIC_DEMO_DATA
+P00145,90.0,Male,Diabetes,Emergency,3.0,1,Home,2025-05-28,0,SYNTHETIC_DEMO_DATA
+P00146,80.0,Male,Hypertension,Urgent,6.0,1,Home,2025-12-26,0,SYNTHETIC_DEMO_DATA
+P00147,20.0,Female,Hypertension,Elective,4.0,1,Home,2025-06-09,0,SYNTHETIC_DEMO_DATA
+P00148,35.0,Male,Respiratory,Elective,2.0,1,Rehabilitation,2025-02-11,0,SYNTHETIC_DEMO_DATA
+P00149,77.0,Male,Unknown,Elective,5.0,1,Home,2025-09-24,0,SYNTHETIC_DEMO_DATA
+P00150,22.0,Female,Unknown,Urgent,5.0,0,Home,2025-09-15,0,SYNTHETIC_DEMO_DATA
+P00151,54.0,Female,Hypertension,Urgent,6.0,1,Home,2025-03-21,0,SYNTHETIC_DEMO_DATA
+P00152,38.0,Male,Hypertension,Emergency,7.0,1,Rehabilitation,2025-11-07,0,SYNTHETIC_DEMO_DATA
+P00153,84.0,Male,Hypertension,Urgent,9.0,0,Home,2025-05-24,0,SYNTHETIC_DEMO_DATA
+P00154,39.0,Female,Diabetes,Elective,6.0,0,Home,2025-02-25,0,SYNTHETIC_DEMO_DATA
+P00155,49.0,Male,Unknown,Emergency,4.0,0,Rehabilitation,2025-03-04,0,SYNTHETIC_DEMO_DATA
+P00156,66.0,Female,Hypertension,Urgent,6.0,0,Home,2025-09-18,0,SYNTHETIC_DEMO_DATA
+P00157,27.0,Male,Diabetes,Emergency,3.0,2,Home,2025-03-20,0,SYNTHETIC_DEMO_DATA
+P00158,58.0,Female,Unknown,Elective,3.0,0,Home,2025-06-21,0,SYNTHETIC_DEMO_DATA
+P00159,54.0,Male,Hypertension,Emergency,10.0,0,Home,2025-09-25,0,SYNTHETIC_DEMO_DATA
+P00160,75.0,Female,Diabetes,Emergency,3.0,0,Home,2025-11-08,0,SYNTHETIC_DEMO_DATA
+P00161,90.0,Female,Diabetes,Urgent,2.0,1,Home,2025-06-28,0,SYNTHETIC_DEMO_DATA
+P00162,66.0,Male,Heart Disease,Emergency,6.0,1,Home,2025-11-28,0,SYNTHETIC_DEMO_DATA
+P00163,47.0,Female,Respiratory,Emergency,3.0,1,Home,2025-04-21,0,SYNTHETIC_DEMO_DATA
+P00164,47.0,Female,Diabetes,Emergency,7.0,0,Home,2025-11-15,0,SYNTHETIC_DEMO_DATA
+P00165,48.0,Female,Unknown,Elective,9.0,1,Other facility,2025-04-02,0,SYNTHETIC_DEMO_DATA
+P00166,77.0,Male,Unknown,Urgent,2.0,0,Home,2025-01-24,0,SYNTHETIC_DEMO_DATA
+P00167,41.0,Male,Unknown,Urgent,6.0,1,Home,2025-09-22,0,SYNTHETIC_DEMO_DATA
+P00168,30.0,Other,Diabetes,Emergency,3.0,0,Home,2025-10-04,0,SYNTHETIC_DEMO_DATA
+P00169,42.0,Female,Diabetes,Elective,3.0,0,Home,2025-12-05,0,SYNTHETIC_DEMO_DATA
+P00170,19.0,Female,Unknown,Emergency,5.0,0,Home,2025-12-03,0,SYNTHETIC_DEMO_DATA
+P00171,25.0,Female,Hypertension,Elective,3.0,0,Home,2025-02-07,0,SYNTHETIC_DEMO_DATA
+P00172,24.0,Male,Heart Disease,Emergency,5.0,0,Home,2025-08-15,0,SYNTHETIC_DEMO_DATA
+P00173,74.0,Other,Respiratory,Emergency,4.0,1,Home,2025-09-15,0,SYNTHETIC_DEMO_DATA
+P00174,70.0,Male,Diabetes,Emergency,7.0,2,Home,2025-08-08,1,SYNTHETIC_DEMO_DATA
+P00175,68.0,Male,Respiratory,Elective,7.0,0,Rehabilitation,2025-01-07,0,SYNTHETIC_DEMO_DATA
+P00176,51.0,Female,Unknown,Elective,3.0,3,Rehabilitation,2025-01-17,0,SYNTHETIC_DEMO_DATA
+P00177,70.0,Male,Respiratory,Emergency,5.0,0,Home,2025-09-02,0,SYNTHETIC_DEMO_DATA
+P00178,29.0,Male,Hypertension,Urgent,8.0,0,Home,2025-11-09,1,SYNTHETIC_DEMO_DATA
+P00179,83.0,Female,Unknown,Elective,2.0,1,Home,2025-03-07,0,SYNTHETIC_DEMO_DATA
+P00180,54.0,Female,Heart Disease,Emergency,4.0,0,Home,2025-01-17,0,SYNTHETIC_DEMO_DATA
+P00181,86.0,Female,Respiratory,Urgent,5.0,1,Rehabilitation,2025-05-28,0,SYNTHETIC_DEMO_DATA
+P00182,29.0,Female,Unknown,Urgent,2.0,1,Rehabilitation,2025-04-25,0,SYNTHETIC_DEMO_DATA
+P00183,54.0,Female,Respiratory,Emergency,3.0,1,Home,2025-12-25,0,SYNTHETIC_DEMO_DATA
+P00184,68.0,Female,Hypertension,Elective,11.0,1,Rehabilitation,2025-12-04,0,SYNTHETIC_DEMO_DATA
+P00185,54.0,Male,Diabetes,Emergency,3.0,2,Home,2025-07-23,0,SYNTHETIC_DEMO_DATA
+P00186,50.0,Female,Hypertension,Elective,3.0,0,Rehabilitation,2025-12-13,0,SYNTHETIC_DEMO_DATA
+P00187,30.0,Female,Heart Disease,Emergency,6.0,1,Home,2025-03-25,0,SYNTHETIC_DEMO_DATA
+P00188,45.0,Male,Heart Disease,Elective,2.0,0,Home,2025-12-29,0,SYNTHETIC_DEMO_DATA
+P00189,35.0,Male,Heart Disease,Emergency,4.0,0,Home,2025-06-13,0,SYNTHETIC_DEMO_DATA
+P00190,40.0,Male,Hypertension,Elective,2.0,0,Other facility,2025-06-23,0,SYNTHETIC_DEMO_DATA
+P00191,67.0,Female,Respiratory,Urgent,5.0,0,Home,2025-01-19,0,SYNTHETIC_DEMO_DATA
+P00192,64.0,Male,Unknown,Emergency,1.0,1,Home,2025-03-06,0,SYNTHETIC_DEMO_DATA
+P00193,62.0,Female,Hypertension,Urgent,4.0,1,Home,2025-03-12,0,SYNTHETIC_DEMO_DATA
+P00194,44.0,Female,Respiratory,Urgent,5.0,0,Home,2025-06-28,0,SYNTHETIC_DEMO_DATA
+P00195,88.0,Male,Respiratory,Urgent,3.0,0,Other facility,2025-03-11,0,SYNTHETIC_DEMO_DATA
+P00196,24.0,Male,Heart Disease,Emergency,3.0,2,Home,2025-02-07,0,SYNTHETIC_DEMO_DATA
+P00197,43.0,Male,Diabetes,Urgent,3.0,0,Home,2025-08-09,0,SYNTHETIC_DEMO_DATA
+P00198,26.0,Male,Respiratory,Emergency,4.0,0,Home,2025-11-15,0,SYNTHETIC_DEMO_DATA
+P00199,42.0,Male,Unknown,Emergency,10.0,0,Home,2025-01-26,1,SYNTHETIC_DEMO_DATA
+P00200,88.0,Female,Respiratory,Urgent,7.0,1,Home,2025-07-24,0,SYNTHETIC_DEMO_DATA
+P00201,44.0,Female,Unknown,Elective,4.0,2,Home,2025-12-17,0,SYNTHETIC_DEMO_DATA
+P00202,84.0,Female,Unknown,Elective,3.0,1,Home,2025-05-28,0,SYNTHETIC_DEMO_DATA
+P00203,54.0,Female,Hypertension,Emergency,7.0,1,Home,2025-03-08,0,SYNTHETIC_DEMO_DATA
+P00204,69.0,Male,Heart Disease,Urgent,4.0,1,Home,2025-01-30,0,SYNTHETIC_DEMO_DATA
+P00205,51.0,Female,Hypertension,Elective,2.0,0,Home,2025-12-08,0,SYNTHETIC_DEMO_DATA
+P00206,37.0,Male,Unknown,Emergency,3.0,1,Home,2025-05-28,0,SYNTHETIC_DEMO_DATA
+P00207,73.0,Male,Diabetes,Urgent,9.0,0,Rehabilitation,2025-02-08,0,SYNTHETIC_DEMO_DATA
+P00208,88.0,Male,Hypertension,Emergency,6.0,1,Rehabilitation,2025-11-13,0,SYNTHETIC_DEMO_DATA
+P00209,37.0,Female,Unknown,Emergency,3.0,2,Home,2025-10-20,0,SYNTHETIC_DEMO_DATA
+P00210,74.0,Female,Hypertension,Elective,1.0,0,Home,2025-09-14,0,SYNTHETIC_DEMO_DATA
+P00211,37.0,Other,Respiratory,Urgent,5.0,0,Other facility,2025-01-31,1,SYNTHETIC_DEMO_DATA
+P00212,70.0,Male,Hypertension,Emergency,4.0,1,Home,2025-01-31,0,SYNTHETIC_DEMO_DATA
+P00213,75.0,Male,Unknown,Emergency,3.0,1,Home,2025-03-21,0,SYNTHETIC_DEMO_DATA
+P00214,50.0,Male,Unknown,Emergency,7.0,0,Home,2025-02-28,0,SYNTHETIC_DEMO_DATA
+P00215,71.0,Male,Hypertension,Urgent,6.0,1,Home,2025-07-14,0,SYNTHETIC_DEMO_DATA
+P00216,37.0,Female,Respiratory,Emergency,1.0,2,Home,2025-05-24,0,SYNTHETIC_DEMO_DATA
+P00217,23.0,Male,Hypertension,Elective,4.0,0,Home,2025-10-07,0,SYNTHETIC_DEMO_DATA
+P00218,25.0,Female,Heart Disease,Urgent,1.0,0,Home,2025-02-07,0,SYNTHETIC_DEMO_DATA
+P00219,50.0,Male,Respiratory,Emergency,3.0,1,Other facility,2025-09-23,0,SYNTHETIC_DEMO_DATA
+P00220,83.0,Male,Unknown,Elective,1.0,1,Home,2025-12-07,0,SYNTHETIC_DEMO_DATA
+P00221,27.0,Male,Diabetes,Elective,1.0,3,Home,2025-02-17,0,SYNTHETIC_DEMO_DATA
+P00222,51.0,Female,Diabetes,Urgent,5.0,1,Home,2025-08-27,0,SYNTHETIC_DEMO_DATA
+P00223,69.0,Female,Respiratory,Emergency,5.0,0,Home,2025-07-05,0,SYNTHETIC_DEMO_DATA
+P00224,32.0,Male,Heart Disease,Emergency,4.0,0,Home,2025-02-04,0,SYNTHETIC_DEMO_DATA
+P00225,70.0,Female,Heart Disease,Emergency,3.0,0,Home,2025-04-17,0,SYNTHETIC_DEMO_DATA
+P00226,40.0,Female,Diabetes,Elective,1.0,1,Home,2025-10-15,0,SYNTHETIC_DEMO_DATA
+P00227,77.0,Female,Hypertension,Elective,3.0,0,Home,2025-11-14,0,SYNTHETIC_DEMO_DATA
+P00228,60.0,Female,Unknown,Emergency,5.0,2,Rehabilitation,2025-05-15,0,SYNTHETIC_DEMO_DATA
+P00229,57.0,Female,Diabetes,Emergency,5.0,1,Home,2025-02-08,1,SYNTHETIC_DEMO_DATA
+P00230,30.0,Male,Hypertension,Urgent,9.0,1,Rehabilitation,2025-03-31,0,SYNTHETIC_DEMO_DATA
+P00231,51.0,Female,Unknown,Emergency,8.0,0,Home,2025-11-04,0,SYNTHETIC_DEMO_DATA
+P00232,80.0,Female,Diabetes,Emergency,4.0,0,Home,2025-07-28,0,SYNTHETIC_DEMO_DATA
+P00233,19.0,Female,Respiratory,Elective,3.0,1,Home,2025-06-07,0,SYNTHETIC_DEMO_DATA
+P00234,73.0,Female,Hypertension,Emergency,2.0,1,Home,2025-01-05,0,SYNTHETIC_DEMO_DATA
+P00235,53.0,Female,Unknown,Emergency,1.0,0,Home,2025-10-13,0,SYNTHETIC_DEMO_DATA
+P00236,70.0,Male,Respiratory,Emergency,2.0,0,Home,2025-06-19,1,SYNTHETIC_DEMO_DATA
+P00237,66.0,Female,Unknown,Emergency,5.0,0,Home,2025-07-19,0,SYNTHETIC_DEMO_DATA
+P00238,49.0,Female,Diabetes,Elective,6.0,0,Home,2025-11-04,0,SYNTHETIC_DEMO_DATA
+P00239,40.0,Female,Heart Disease,Elective,3.0,1,Other facility,2025-07-25,0,SYNTHETIC_DEMO_DATA
+P00240,63.0,Female,Respiratory,Elective,4.0,0,Home,2025-12-05,0,SYNTHETIC_DEMO_DATA
+P00241,28.0,Female,Hypertension,Emergency,2.0,1,Home,2025-07-24,1,SYNTHETIC_DEMO_DATA
+P00242,60.0,Female,Hypertension,Urgent,1.0,0,Rehabilitation,2025-05-06,0,SYNTHETIC_DEMO_DATA
+P00243,24.0,Male,Diabetes,Emergency,15.0,0,Rehabilitation,2025-12-03,0,SYNTHETIC_DEMO_DATA
+P00244,65.0,Female,Unknown,Elective,1.0,0,Home,2025-08-23,0,SYNTHETIC_DEMO_DATA
+P00245,63.0,Male,Respiratory,Emergency,3.0,0,Home,2025-10-05,0,SYNTHETIC_DEMO_DATA
+P00246,24.0,Female,Heart Disease,Elective,2.0,1,Home,2025-03-24,0,SYNTHETIC_DEMO_DATA
+P00247,73.0,Female,Respiratory,Emergency,5.0,1,Home,2025-09-02,0,SYNTHETIC_DEMO_DATA
+P00248,48.0,Female,Heart Disease,Emergency,3.0,1,Home,2025-07-24,0,SYNTHETIC_DEMO_DATA
+P00249,75.0,Male,Hypertension,Elective,6.0,0,Home,2025-02-08,0,SYNTHETIC_DEMO_DATA
+P00250,21.0,Male,Hypertension,Emergency,7.0,0,Home,2025-04-03,0,SYNTHETIC_DEMO_DATA
+P00251,31.0,Female,Heart Disease,Emergency,1.0,2,Home,2025-11-29,1,SYNTHETIC_DEMO_DATA
+P00252,54.0,Female,Diabetes,Elective,2.0,0,Rehabilitation,2025-07-28,0,SYNTHETIC_DEMO_DATA
+P00253,31.0,Female,Unknown,Urgent,6.0,1,Rehabilitation,2025-10-10,0,SYNTHETIC_DEMO_DATA
+P00254,42.0,Female,Unknown,Emergency,8.0,0,Home,2025-03-04,0,SYNTHETIC_DEMO_DATA
+P00255,66.0,Male,Hypertension,Urgent,4.0,1,Home,2025-03-21,0,SYNTHETIC_DEMO_DATA
+P00256,28.0,Female,Heart Disease,Elective,5.0,1,Home,2025-12-10,0,SYNTHETIC_DEMO_DATA
+P00257,67.0,Female,Diabetes,Urgent,9.0,0,Home,2025-06-03,0,SYNTHETIC_DEMO_DATA
+P00258,25.0,Male,Unknown,Elective,3.0,1,Home,2025-11-20,0,SYNTHETIC_DEMO_DATA
+P00259,30.0,Female,Unknown,Elective,4.0,0,Home,2025-10-23,0,SYNTHETIC_DEMO_DATA
+P00260,60.0,Female,Unknown,Elective,8.0,0,Home,2025-05-03,0,SYNTHETIC_DEMO_DATA
+P00261,75.0,Male,Hypertension,Elective,9.0,1,Home,2025-12-13,0,SYNTHETIC_DEMO_DATA
+P00262,30.0,Female,Diabetes,Urgent,4.0,0,Home,2025-10-11,0,SYNTHETIC_DEMO_DATA
+P00263,39.0,Female,Diabetes,Emergency,2.0,3,Home,2025-02-16,1,SYNTHETIC_DEMO_DATA
+P00264,85.0,Female,Diabetes,Emergency,4.0,0,Home,2025-02-04,0,SYNTHETIC_DEMO_DATA
+P00265,90.0,Male,Diabetes,Emergency,4.0,1,Home,2025-02-16,0,SYNTHETIC_DEMO_DATA
+P00266,60.0,Female,Diabetes,Urgent,2.0,2,Home,2025-09-28,1,SYNTHETIC_DEMO_DATA
+P00267,50.0,Female,Unknown,Emergency,2.0,0,Other facility,2025-02-22,0,SYNTHETIC_DEMO_DATA
+P00268,43.0,Female,Diabetes,Elective,9.0,1,Home,2025-04-14,0,SYNTHETIC_DEMO_DATA
+P00269,62.0,Female,Diabetes,Urgent,5.0,0,Home,2025-06-08,1,SYNTHETIC_DEMO_DATA
+P00270,61.0,Male,Unknown,Urgent,3.0,0,Home,2025-02-19,0,SYNTHETIC_DEMO_DATA
+P00271,39.0,Female,Heart Disease,Emergency,2.0,2,Home,2025-05-01,0,SYNTHETIC_DEMO_DATA
+P00272,19.0,Male,Respiratory,Elective,2.0,2,Home,2025-09-05,0,SYNTHETIC_DEMO_DATA
+P00273,29.0,Male,Heart Disease,Urgent,1.0,0,Home,2025-12-21,0,SYNTHETIC_DEMO_DATA
+P00274,87.0,Male,Unknown,Emergency,4.0,1,Home,2025-06-21,0,SYNTHETIC_DEMO_DATA
+P00275,48.0,Female,Heart Disease,Elective,2.0,0,Home,2025-09-30,0,SYNTHETIC_DEMO_DATA
+P00276,53.0,Male,Heart Disease,Emergency,5.0,0,Rehabilitation,2025-07-13,0,SYNTHETIC_DEMO_DATA
+P00277,52.0,Male,Respiratory,Elective,6.0,4,Other facility,2025-06-20,0,SYNTHETIC_DEMO_DATA
+P00278,75.0,Female,Unknown,Elective,5.0,0,Home,2025-07-09,0,SYNTHETIC_DEMO_DATA
+P00279,22.0,Male,Hypertension,Emergency,3.0,3,Home,2025-12-16,0,SYNTHETIC_DEMO_DATA
+P00280,24.0,Male,Hypertension,Emergency,2.0,0,Home,2025-01-22,0,SYNTHETIC_DEMO_DATA
+P00281,38.0,Female,Diabetes,Emergency,1.0,1,Home,2025-07-07,0,SYNTHETIC_DEMO_DATA
+P00282,53.0,Male,Respiratory,Emergency,8.0,0,Home,2025-01-19,0,SYNTHETIC_DEMO_DATA
+P00283,66.0,Female,Hypertension,Elective,5.0,0,Home,2025-11-16,0,SYNTHETIC_DEMO_DATA
+P00284,53.0,Male,Diabetes,Emergency,3.0,0,Home,2025-08-08,0,SYNTHETIC_DEMO_DATA
+P00285,50.0,Other,Hypertension,Emergency,6.0,0,Home,2025-01-18,0,SYNTHETIC_DEMO_DATA
+P00286,86.0,Female,Unknown,Elective,7.0,3,Home,2025-08-16,0,SYNTHETIC_DEMO_DATA
+P00287,29.0,Male,Hypertension,Elective,2.0,0,Home,2025-06-09,0,SYNTHETIC_DEMO_DATA
+P00288,59.0,Female,Respiratory,Elective,4.0,0,Home,2025-01-18,0,SYNTHETIC_DEMO_DATA
+P00289,57.0,Male,Unknown,Urgent,5.0,0,Home,2025-12-24,0,SYNTHETIC_DEMO_DATA
+P00290,52.0,Male,Diabetes,Emergency,9.0,0,Home,2025-05-19,0,SYNTHETIC_DEMO_DATA
+P00291,76.0,Female,Respiratory,Urgent,3.0,2,Home,2025-01-09,0,SYNTHETIC_DEMO_DATA
+P00292,37.0,Female,Hypertension,Emergency,2.0,0,Rehabilitation,2025-08-12,0,SYNTHETIC_DEMO_DATA
+P00293,87.0,Female,Diabetes,Elective,5.0,0,Home,2025-05-17,0,SYNTHETIC_DEMO_DATA
+P00294,42.0,Female,Respiratory,Urgent,6.0,0,Rehabilitation,2025-08-28,0,SYNTHETIC_DEMO_DATA
+P00295,57.0,Female,Unknown,Urgent,4.0,0,Home,2025-03-01,0,SYNTHETIC_DEMO_DATA
+P00296,56.0,Female,Hypertension,Elective,10.0,0,Home,2025-10-30,0,SYNTHETIC_DEMO_DATA
+P00297,80.0,Female,Heart Disease,Elective,3.0,0,Home,2025-06-03,0,SYNTHETIC_DEMO_DATA
+P00298,50.0,Female,Hypertension,Emergency,4.0,1,Home,2025-06-03,0,SYNTHETIC_DEMO_DATA
+P00299,38.0,Male,Heart Disease,Elective,1.0,0,Home,2025-10-21,0,SYNTHETIC_DEMO_DATA
+P00300,19.0,Male,Heart Disease,Elective,2.0,0,Home,2025-07-20,0,SYNTHETIC_DEMO_DATA
+P00301,44.0,Male,Heart Disease,Urgent,2.0,0,Home,2025-01-01,0,SYNTHETIC_DEMO_DATA
+P00302,78.0,Female,Heart Disease,Elective,3.0,0,Home,2025-07-31,0,SYNTHETIC_DEMO_DATA
+P00303,18.0,Male,Diabetes,Emergency,1.0,1,Other facility,2025-08-24,0,SYNTHETIC_DEMO_DATA
+P00304,83.0,Male,Respiratory,Elective,6.0,2,Other facility,2025-04-24,1,SYNTHETIC_DEMO_DATA
+P00305,57.0,Female,Respiratory,Emergency,2.0,0,Home,2025-03-07,0,SYNTHETIC_DEMO_DATA
+P00306,28.0,Female,Unknown,Emergency,14.0,0,Home,2025-01-20,0,SYNTHETIC_DEMO_DATA
+P00307,40.0,Male,Diabetes,Emergency,2.0,0,Rehabilitation,2025-11-05,0,SYNTHETIC_DEMO_DATA
+P00308,58.0,Female,Hypertension,Elective,4.0,1,Home,2025-01-02,0,SYNTHETIC_DEMO_DATA
+P00309,41.0,Male,Hypertension,Emergency,4.0,0,Home,2025-08-01,0,SYNTHETIC_DEMO_DATA
+P00310,25.0,Other,Diabetes,Emergency,2.0,0,Home,2025-11-02,0,SYNTHETIC_DEMO_DATA
+P00311,66.0,Female,Diabetes,Emergency,3.0,0,Home,2025-05-09,0,SYNTHETIC_DEMO_DATA
+P00312,67.0,Female,Hypertension,Urgent,3.0,1,Home,2025-03-15,0,SYNTHETIC_DEMO_DATA
+P00313,26.0,Other,Respiratory,Elective,7.0,0,Home,2025-09-18,0,SYNTHETIC_DEMO_DATA
+P00314,38.0,Male,Hypertension,Emergency,5.0,0,Home,2025-08-19,0,SYNTHETIC_DEMO_DATA
+P00315,35.0,Female,Unknown,Emergency,6.0,1,Home,2025-01-06,0,SYNTHETIC_DEMO_DATA
+P00316,66.0,Male,Heart Disease,Elective,7.0,1,Home,2025-07-30,0,SYNTHETIC_DEMO_DATA
+P00317,71.0,Male,Respiratory,Emergency,6.0,0,Home,2025-01-01,0,SYNTHETIC_DEMO_DATA
+P00318,71.0,Male,Hypertension,Elective,4.0,1,Home,2025-05-26,0,SYNTHETIC_DEMO_DATA
+P00319,86.0,Male,Heart Disease,Emergency,2.0,0,Other facility,2025-04-21,0,SYNTHETIC_DEMO_DATA
+P00320,74.0,Female,Unknown,Urgent,4.0,1,Rehabilitation,2025-11-01,0,SYNTHETIC_DEMO_DATA
+P00321,41.0,Female,Unknown,Emergency,2.0,0,Home,2025-12-23,0,SYNTHETIC_DEMO_DATA
+P00322,25.0,Male,Heart Disease,Elective,3.0,1,Home,2025-09-12,0,SYNTHETIC_DEMO_DATA
+P00323,62.0,Female,Heart Disease,Emergency,3.0,0,Home,2025-09-26,0,SYNTHETIC_DEMO_DATA
+P00324,84.0,Male,Heart Disease,Urgent,3.0,0,Home,2025-01-09,0,SYNTHETIC_DEMO_DATA
+P00325,89.0,Male,Respiratory,Urgent,1.0,1,Home,2025-01-24,0,SYNTHETIC_DEMO_DATA
+P00326,34.0,Female,Diabetes,Elective,1.0,0,Home,2025-10-11,1,SYNTHETIC_DEMO_DATA
+P00327,35.0,Male,Heart Disease,Emergency,3.0,1,Home,2025-06-06,0,SYNTHETIC_DEMO_DATA
+P00328,20.0,Female,Heart Disease,Emergency,8.0,1,Home,2025-07-05,0,SYNTHETIC_DEMO_DATA
+P00329,28.0,Male,Unknown,Urgent,4.0,0,Rehabilitation,2025-09-10,0,SYNTHETIC_DEMO_DATA
+P00330,58.0,Female,Heart Disease,Elective,7.0,1,Home,2025-05-07,0,SYNTHETIC_DEMO_DATA
+P00331,57.0,Male,Hypertension,Emergency,2.0,0,Home,2025-09-06,0,SYNTHETIC_DEMO_DATA
+P00332,45.0,Male,Unknown,Emergency,3.0,1,Home,2025-09-23,0,SYNTHETIC_DEMO_DATA
+P00333,40.0,Female,Hypertension,Emergency,14.0,2,Home,2025-03-29,0,SYNTHETIC_DEMO_DATA
+P00334,78.0,Male,Diabetes,Urgent,2.0,2,Home,2025-09-08,0,SYNTHETIC_DEMO_DATA
+P00335,51.0,Male,Diabetes,Elective,5.0,0,Home,2025-03-03,1,SYNTHETIC_DEMO_DATA
+P00336,77.0,Male,Diabetes,Elective,5.0,1,Home,2025-04-24,0,SYNTHETIC_DEMO_DATA
+P00337,88.0,Male,Diabetes,Elective,5.0,0,Home,2025-10-12,0,SYNTHETIC_DEMO_DATA
+P00338,41.0,Other,Hypertension,Emergency,5.0,0,Home,2025-12-25,0,SYNTHETIC_DEMO_DATA
+P00339,32.0,Female,Respiratory,Emergency,2.0,1,Home,2025-01-24,0,SYNTHETIC_DEMO_DATA
+P00340,87.0,Male,Respiratory,Emergency,3.0,1,Home,2025-08-25,0,SYNTHETIC_DEMO_DATA
+P00341,64.0,Female,Diabetes,Elective,1.0,0,Home,2025-07-27,0,SYNTHETIC_DEMO_DATA
+P00342,39.0,Male,Heart Disease,Emergency,9.0,1,Home,2025-08-10,0,SYNTHETIC_DEMO_DATA
+P00343,63.0,Male,Diabetes,Emergency,5.0,0,Home,2025-10-15,0,SYNTHETIC_DEMO_DATA
+P00344,55.0,Female,Unknown,Emergency,2.0,0,Home,2025-01-26,0,SYNTHETIC_DEMO_DATA
+P00345,84.0,Female,Diabetes,Emergency,2.0,1,Home,2025-09-27,0,SYNTHETIC_DEMO_DATA
+P00346,36.0,Male,Heart Disease,Elective,8.0,0,Home,2025-04-12,0,SYNTHETIC_DEMO_DATA
+P00347,90.0,Female,Hypertension,Emergency,2.0,0,Home,2025-02-26,0,SYNTHETIC_DEMO_DATA
+P00348,86.0,Male,Heart Disease,Emergency,2.0,0,Other facility,2025-06-13,0,SYNTHETIC_DEMO_DATA
+P00349,54.0,Female,Hypertension,Elective,2.0,0,Home,2025-01-10,0,SYNTHETIC_DEMO_DATA
+P00350,30.0,Male,Respiratory,Emergency,6.0,1,Rehabilitation,2025-08-19,1,SYNTHETIC_DEMO_DATA
+P00351,56.0,Female,Hypertension,Emergency,7.0,0,Home,2025-07-26,0,SYNTHETIC_DEMO_DATA
+P00352,21.0,Female,Unknown,Emergency,3.0,1,Home,2025-07-07,0,SYNTHETIC_DEMO_DATA
+P00353,39.0,Male,Heart Disease,Urgent,7.0,0,Other facility,2025-01-12,0,SYNTHETIC_DEMO_DATA
+P00354,49.0,Male,Respiratory,Emergency,5.0,0,Home,2025-10-06,0,SYNTHETIC_DEMO_DATA
+P00355,88.0,Female,Unknown,Elective,2.0,0,Home,2025-01-13,0,SYNTHETIC_DEMO_DATA
+P00356,90.0,Female,Unknown,Urgent,9.0,1,Other facility,2025-04-06,1,SYNTHETIC_DEMO_DATA
+P00357,29.0,Male,Diabetes,Elective,2.0,0,Home,2025-05-25,0,SYNTHETIC_DEMO_DATA
+P00358,83.0,Male,Hypertension,Emergency,3.0,0,Home,2025-09-14,0,SYNTHETIC_DEMO_DATA
+P00359,24.0,Female,Hypertension,Elective,3.0,0,Home,2025-05-29,0,SYNTHETIC_DEMO_DATA
+P00360,72.0,Male,Hypertension,Emergency,3.0,0,Home,2025-10-26,0,SYNTHETIC_DEMO_DATA
+P00361,79.0,Male,Heart Disease,Emergency,1.0,0,Home,2025-12-08,0,SYNTHETIC_DEMO_DATA
+P00362,83.0,Male,Unknown,Elective,12.0,1,Home,2025-10-07,0,SYNTHETIC_DEMO_DATA
+P00363,34.0,Male,Unknown,Emergency,1.0,1,Rehabilitation,2025-01-15,0,SYNTHETIC_DEMO_DATA
+P00364,83.0,Male,Heart Disease,Emergency,9.0,0,Home,2025-10-09,0,SYNTHETIC_DEMO_DATA
+P00365,26.0,Female,Heart Disease,Emergency,2.0,3,Home,2025-03-17,0,SYNTHETIC_DEMO_DATA
+P00366,55.0,Male,Unknown,Emergency,2.0,0,Home,2025-11-21,0,SYNTHETIC_DEMO_DATA
+P00367,52.0,Male,Unknown,Emergency,9.0,0,Home,2025-12-24,0,SYNTHETIC_DEMO_DATA
+P00368,41.0,Male,Diabetes,Elective,5.0,0,Rehabilitation,2025-01-31,0,SYNTHETIC_DEMO_DATA
+P00369,19.0,Female,Heart Disease,Urgent,1.0,0,Home,2025-02-05,0,SYNTHETIC_DEMO_DATA
+P00370,74.0,Female,Unknown,Emergency,1.0,0,Home,2025-09-12,0,SYNTHETIC_DEMO_DATA
+P00371,42.0,Male,Hypertension,Elective,5.0,0,Rehabilitation,2025-02-22,0,SYNTHETIC_DEMO_DATA
+P00372,66.0,Female,Hypertension,Emergency,2.0,0,Rehabilitation,2025-12-20,0,SYNTHETIC_DEMO_DATA
+P00373,47.0,Male,Unknown,Emergency,5.0,2,Rehabilitation,2025-07-17,0,SYNTHETIC_DEMO_DATA
+P00374,45.0,Female,Unknown,Emergency,6.0,0,Home,2025-07-29,0,SYNTHETIC_DEMO_DATA
+P00375,82.0,Male,Unknown,Emergency,2.0,1,Home,2025-11-11,1,SYNTHETIC_DEMO_DATA
+P00376,24.0,Male,Respiratory,Emergency,3.0,1,Home,2025-03-21,0,SYNTHETIC_DEMO_DATA
+P00377,71.0,Female,Hypertension,Emergency,5.0,0,Home,2025-07-22,0,SYNTHETIC_DEMO_DATA
+P00378,72.0,Female,Hypertension,Emergency,2.0,0,Rehabilitation,2025-12-31,0,SYNTHETIC_DEMO_DATA
+P00379,45.0,Male,Heart Disease,Elective,4.0,2,Home,2025-01-09,1,SYNTHETIC_DEMO_DATA
+P00380,37.0,Male,Heart Disease,Emergency,15.0,0,Home,2025-03-05,0,SYNTHETIC_DEMO_DATA
+P00381,18.0,Female,Heart Disease,Emergency,5.0,0,Rehabilitation,2025-02-23,0,SYNTHETIC_DEMO_DATA
+P00382,86.0,Male,Heart Disease,Emergency,3.0,0,Other facility,2025-05-03,1,SYNTHETIC_DEMO_DATA
+P00383,87.0,Male,Hypertension,Elective,13.0,2,Home,2025-02-17,0,SYNTHETIC_DEMO_DATA
+P00384,35.0,Female,Respiratory,Emergency,6.0,0,Other facility,2025-03-04,0,SYNTHETIC_DEMO_DATA
+P00385,20.0,Female,Hypertension,Elective,2.0,0,Home,2025-11-08,0,SYNTHETIC_DEMO_DATA
+P00386,26.0,Female,Hypertension,Emergency,2.0,0,Home,2025-06-19,0,SYNTHETIC_DEMO_DATA
+P00387,22.0,Female,Diabetes,Emergency,1.0,1,Home,2025-05-11,1,SYNTHETIC_DEMO_DATA
+P00388,78.0,Female,Diabetes,Urgent,5.0,1,Other facility,2025-06-02,0,SYNTHETIC_DEMO_DATA
+P00389,83.0,Female,Unknown,Emergency,1.0,2,Rehabilitation,2025-12-21,0,SYNTHETIC_DEMO_DATA
+P00390,29.0,Male,Hypertension,Emergency,13.0,1,Home,2025-06-29,0,SYNTHETIC_DEMO_DATA
+P00391,72.0,Female,Diabetes,Emergency,3.0,1,Home,2025-06-21,0,SYNTHETIC_DEMO_DATA
+P00392,31.0,Male,Respiratory,Urgent,7.0,0,Home,2025-12-05,0,SYNTHETIC_DEMO_DATA
+P00393,44.0,Female,Heart Disease,Elective,3.0,0,Home,2025-01-14,0,SYNTHETIC_DEMO_DATA
+P00394,61.0,Female,Diabetes,Elective,5.0,0,Rehabilitation,2025-06-24,0,SYNTHETIC_DEMO_DATA
+P00395,70.0,Male,Hypertension,Urgent,3.0,0,Home,2025-10-01,0,SYNTHETIC_DEMO_DATA
+P00396,81.0,Male,Diabetes,Emergency,4.0,1,Home,2025-07-07,0,SYNTHETIC_DEMO_DATA
+P00397,21.0,Female,Respiratory,Urgent,8.0,0,Home,2025-11-13,0,SYNTHETIC_DEMO_DATA
+P00398,32.0,Female,Hypertension,Emergency,11.0,1,Home,2025-11-20,0,SYNTHETIC_DEMO_DATA
+P00399,38.0,Female,Diabetes,Elective,10.0,0,Home,2025-05-03,0,SYNTHETIC_DEMO_DATA
+P00400,40.0,Male,Diabetes,Emergency,20.0,1,Other facility,2025-10-26,0,SYNTHETIC_DEMO_DATA
+P00401,90.0,Female,Heart Disease,Emergency,2.0,0,Home,2025-03-31,0,SYNTHETIC_DEMO_DATA
+P00402,74.0,Female,Diabetes,Urgent,5.0,1,Home,2025-03-29,0,SYNTHETIC_DEMO_DATA
+P00403,41.0,Female,Unknown,Emergency,2.0,0,Home,2025-12-23,0,SYNTHETIC_DEMO_DATA
+P00404,88.0,Female,Diabetes,Urgent,8.0,0,Rehabilitation,2025-01-05,0,SYNTHETIC_DEMO_DATA
+P00405,54.0,Male,Heart Disease,Emergency,2.0,1,Rehabilitation,2025-05-09,1,SYNTHETIC_DEMO_DATA
+P00406,54.0,Male,Hypertension,Elective,8.0,1,Home,2025-08-18,0,SYNTHETIC_DEMO_DATA
+P00407,49.0,Male,Hypertension,Urgent,4.0,1,Home,2025-05-31,0,SYNTHETIC_DEMO_DATA
+P00408,28.0,Female,Diabetes,Emergency,4.0,0,Rehabilitation,2025-11-05,0,SYNTHETIC_DEMO_DATA
+P00409,86.0,Female,Unknown,Urgent,4.0,1,Home,2025-04-02,0,SYNTHETIC_DEMO_DATA
+P00410,19.0,Female,Unknown,Elective,1.0,0,Home,2025-07-21,0,SYNTHETIC_DEMO_DATA
+P00411,30.0,Male,Diabetes,Elective,2.0,0,Home,2025-02-15,0,SYNTHETIC_DEMO_DATA
+P00412,34.0,Male,Diabetes,Emergency,4.0,0,Home,2025-03-19,0,SYNTHETIC_DEMO_DATA
+P00413,38.0,Male,Unknown,Elective,4.0,0,Other facility,2025-03-05,0,SYNTHETIC_DEMO_DATA
+P00414,27.0,Other,Heart Disease,Elective,2.0,1,Other facility,2025-09-28,0,SYNTHETIC_DEMO_DATA
+P00415,19.0,Other,Diabetes,Emergency,3.0,0,Home,2025-03-15,0,SYNTHETIC_DEMO_DATA
+P00416,67.0,Male,Diabetes,Emergency,5.0,0,Home,2025-09-02,1,SYNTHETIC_DEMO_DATA
+P00417,54.0,Female,Respiratory,Emergency,2.0,0,Rehabilitation,2025-05-07,0,SYNTHETIC_DEMO_DATA
+P00418,26.0,Female,Respiratory,Urgent,1.0,0,Other facility,2025-07-26,0,SYNTHETIC_DEMO_DATA
+P00419,39.0,Female,Heart Disease,Emergency,10.0,0,Home,2025-11-15,0,SYNTHETIC_DEMO_DATA
+P00420,54.0,Male,Unknown,Elective,5.0,0,Home,2025-11-12,0,SYNTHETIC_DEMO_DATA
+P00421,85.0,Female,Heart Disease,Urgent,3.0,1,Home,2025-01-05,0,SYNTHETIC_DEMO_DATA
+P00422,68.0,Male,Hypertension,Emergency,2.0,1,Rehabilitation,2025-10-14,0,SYNTHETIC_DEMO_DATA
+P00423,73.0,Male,Unknown,Emergency,2.0,0,Home,2025-12-15,0,SYNTHETIC_DEMO_DATA
+P00424,60.0,Male,Hypertension,Elective,8.0,0,Home,2025-09-01,0,SYNTHETIC_DEMO_DATA
+P00425,48.0,Female,Diabetes,Emergency,1.0,0,Home,2025-03-10,0,SYNTHETIC_DEMO_DATA
+P00426,32.0,Female,Diabetes,Elective,5.0,2,Home,2025-08-31,0,SYNTHETIC_DEMO_DATA
+P00427,81.0,Female,Hypertension,Elective,5.0,1,Home,2025-08-21,0,SYNTHETIC_DEMO_DATA
+P00428,76.0,Male,Respiratory,Elective,6.0,0,Home,2025-08-30,0,SYNTHETIC_DEMO_DATA
+P00429,19.0,Male,Diabetes,Emergency,3.0,1,Home,2025-06-06,0,SYNTHETIC_DEMO_DATA
+P00430,70.0,Male,Hypertension,Elective,9.0,0,Home,2025-07-11,0,SYNTHETIC_DEMO_DATA
+P00431,24.0,Female,Heart Disease,Elective,6.0,3,Home,2025-08-26,0,SYNTHETIC_DEMO_DATA
+P00432,71.0,Female,Heart Disease,Emergency,3.0,1,Rehabilitation,2025-06-19,0,SYNTHETIC_DEMO_DATA
+P00433,78.0,Female,Respiratory,Elective,4.0,0,Home,2025-10-10,1,SYNTHETIC_DEMO_DATA
+P00434,27.0,Male,Unknown,Urgent,3.0,0,Home,2025-09-17,0,SYNTHETIC_DEMO_DATA
+P00435,49.0,Male,Respiratory,Elective,3.0,3,Home,2025-04-21,0,SYNTHETIC_DEMO_DATA
+P00436,27.0,Female,Diabetes,Emergency,2.0,0,Home,2025-08-11,0,SYNTHETIC_DEMO_DATA
+P00437,59.0,Male,Hypertension,Emergency,4.0,0,Home,2025-10-04,0,SYNTHETIC_DEMO_DATA
+P00438,85.0,Female,Heart Disease,Emergency,3.0,1,Home,2025-06-28,0,SYNTHETIC_DEMO_DATA
+P00439,23.0,Male,Hypertension,Emergency,10.0,0,Other facility,2025-09-18,0,SYNTHETIC_DEMO_DATA
+P00440,47.0,Female,Diabetes,Emergency,3.0,1,Rehabilitation,2025-02-16,1,SYNTHETIC_DEMO_DATA
+P00441,89.0,Female,Diabetes,Urgent,2.0,1,Home,2025-05-21,0,SYNTHETIC_DEMO_DATA
+P00442,39.0,Male,Hypertension,Emergency,4.0,1,Rehabilitation,2025-09-14,0,SYNTHETIC_DEMO_DATA
+P00443,27.0,Female,Hypertension,Urgent,4.0,0,Home,2025-11-23,0,SYNTHETIC_DEMO_DATA
+P00444,54.0,Female,Diabetes,Emergency,5.0,0,Home,2025-08-24,0,SYNTHETIC_DEMO_DATA
+P00445,55.0,Female,Unknown,Emergency,5.0,0,Rehabilitation,2025-08-31,0,SYNTHETIC_DEMO_DATA
+P00446,66.0,Female,Unknown,Emergency,4.0,1,Home,2025-05-05,0,SYNTHETIC_DEMO_DATA
+P00447,40.0,Male,Diabetes,Emergency,4.0,0,Home,2025-09-13,0,SYNTHETIC_DEMO_DATA
+P00448,87.0,Male,Unknown,Elective,6.0,1,Home,2025-05-11,0,SYNTHETIC_DEMO_DATA
+P00449,56.0,Male,Diabetes,Urgent,2.0,1,Home,2025-01-20,0,SYNTHETIC_DEMO_DATA
+P00450,38.0,Female,Unknown,Urgent,2.0,0,Other facility,2025-04-01,0,SYNTHETIC_DEMO_DATA
+P00451,88.0,Male,Unknown,Emergency,1.0,1,Home,2025-08-12,0,SYNTHETIC_DEMO_DATA
+P00452,85.0,Female,Diabetes,Elective,2.0,0,Home,2025-12-18,0,SYNTHETIC_DEMO_DATA
+P00453,54.0,Female,Respiratory,Emergency,7.0,0,Home,2025-06-30,0,SYNTHETIC_DEMO_DATA
+P00454,19.0,Female,Unknown,Urgent,6.0,1,Rehabilitation,2025-11-10,1,SYNTHETIC_DEMO_DATA
+P00455,61.0,Male,Unknown,Elective,11.0,0,Home,2025-10-11,0,SYNTHETIC_DEMO_DATA
+P00456,58.0,Male,Unknown,Emergency,10.0,1,Home,2025-07-24,0,SYNTHETIC_DEMO_DATA
+P00457,28.0,Male,Heart Disease,Emergency,6.0,5,Home,2025-10-21,0,SYNTHETIC_DEMO_DATA
+P00458,64.0,Male,Diabetes,Emergency,4.0,2,Home,2025-05-27,0,SYNTHETIC_DEMO_DATA
+P00459,79.0,Male,Unknown,Emergency,4.0,0,Home,2025-06-11,0,SYNTHETIC_DEMO_DATA
+P00460,25.0,Male,Heart Disease,Urgent,1.0,1,Home,2025-09-26,0,SYNTHETIC_DEMO_DATA
+P00461,70.0,Male,Heart Disease,Elective,4.0,0,Home,2025-08-22,0,SYNTHETIC_DEMO_DATA
+P00462,28.0,Female,Hypertension,Urgent,2.0,0,Home,2025-07-12,0,SYNTHETIC_DEMO_DATA
+P00463,72.0,Female,Heart Disease,Emergency,2.0,0,Home,2025-06-08,0,SYNTHETIC_DEMO_DATA
+P00464,48.0,Female,Diabetes,Elective,5.0,1,Home,2025-12-23,1,SYNTHETIC_DEMO_DATA
+P00465,18.0,Male,Respiratory,Emergency,3.0,2,Home,2025-01-24,1,SYNTHETIC_DEMO_DATA
+P00466,88.0,Female,Diabetes,Elective,4.0,1,Home,2025-01-21,0,SYNTHETIC_DEMO_DATA
+P00467,30.0,Male,Respiratory,Emergency,2.0,2,Home,2025-06-24,0,SYNTHETIC_DEMO_DATA
+P00468,61.0,Female,Unknown,Emergency,7.0,1,Home,2025-01-13,0,SYNTHETIC_DEMO_DATA
+P00469,31.0,Male,Hypertension,Elective,3.0,1,Home,2025-05-05,0,SYNTHETIC_DEMO_DATA
+P00470,86.0,Female,Heart Disease,Emergency,5.0,0,Home,2025-07-27,0,SYNTHETIC_DEMO_DATA
+P00471,71.0,Female,Hypertension,Emergency,3.0,1,Home,2025-05-28,0,SYNTHETIC_DEMO_DATA
+P00472,76.0,Female,Unknown,Elective,1.0,0,Home,2025-03-16,0,SYNTHETIC_DEMO_DATA
+P00473,49.0,Female,Respiratory,Emergency,5.0,1,Home,2025-04-14,0,SYNTHETIC_DEMO_DATA
+P00474,52.0,Male,Hypertension,Urgent,3.0,1,Other facility,2025-08-09,0,SYNTHETIC_DEMO_DATA
+P00475,64.0,Female,Diabetes,Elective,1.0,1,Home,2025-12-14,1,SYNTHETIC_DEMO_DATA
+P00476,75.0,Male,Diabetes,Urgent,1.0,0,Rehabilitation,2025-10-13,1,SYNTHETIC_DEMO_DATA
+P00477,79.0,Female,Hypertension,Elective,7.0,0,Home,2025-07-19,0,SYNTHETIC_DEMO_DATA
+P00478,19.0,Female,Unknown,Elective,1.0,0,Home,2025-02-20,0,SYNTHETIC_DEMO_DATA
+P00479,66.0,Male,Respiratory,Elective,3.0,1,Home,2025-03-30,0,SYNTHETIC_DEMO_DATA
+P00480,25.0,Female,Diabetes,Urgent,12.0,0,Home,2025-06-10,0,SYNTHETIC_DEMO_DATA
+P00481,39.0,Other,Unknown,Elective,5.0,1,Home,2025-04-01,0,SYNTHETIC_DEMO_DATA
+P00482,78.0,Male,Hypertension,Emergency,6.0,0,Home,2025-09-09,1,SYNTHETIC_DEMO_DATA
+P00483,36.0,Male,Unknown,Emergency,3.0,0,Other facility,2025-05-14,0,SYNTHETIC_DEMO_DATA
+P00484,76.0,Female,Hypertension,Elective,1.0,0,Home,2025-11-01,0,SYNTHETIC_DEMO_DATA
+P00485,51.0,Female,Heart Disease,Emergency,4.0,3,Rehabilitation,2025-04-09,1,SYNTHETIC_DEMO_DATA
+P00486,34.0,Male,Unknown,Emergency,1.0,0,Home,2025-07-01,0,SYNTHETIC_DEMO_DATA
+P00487,42.0,Female,Hypertension,Emergency,4.0,0,Home,2025-09-18,0,SYNTHETIC_DEMO_DATA
+P00488,56.0,Female,Respiratory,Elective,4.0,2,Home,2025-03-17,0,SYNTHETIC_DEMO_DATA
+P00489,73.0,Female,Unknown,Emergency,2.0,0,Home,2025-10-05,0,SYNTHETIC_DEMO_DATA
+P00490,54.0,Male,Diabetes,Elective,4.0,2,Other facility,2025-08-02,0,SYNTHETIC_DEMO_DATA
+P00491,86.0,Male,Diabetes,Elective,2.0,1,Rehabilitation,2025-08-25,0,SYNTHETIC_DEMO_DATA
+P00492,81.0,Male,Respiratory,Urgent,4.0,0,Other facility,2025-06-15,0,SYNTHETIC_DEMO_DATA
+P00493,72.0,Male,Hypertension,Emergency,2.0,0,Other facility,2025-12-08,0,SYNTHETIC_DEMO_DATA
+P00494,62.0,Female,Diabetes,Elective,4.0,0,Home,2025-10-09,0,SYNTHETIC_DEMO_DATA
+P00495,39.0,Male,Hypertension,Elective,9.0,1,Home,2025-03-12,0,SYNTHETIC_DEMO_DATA
+P00496,48.0,Female,Respiratory,Emergency,6.0,0,Rehabilitation,2025-07-22,0,SYNTHETIC_DEMO_DATA
+P00497,26.0,Male,Hypertension,Elective,3.0,0,Home,2025-11-26,0,SYNTHETIC_DEMO_DATA
+P00498,45.0,Female,Unknown,Emergency,8.0,1,Rehabilitation,2025-04-12,0,SYNTHETIC_DEMO_DATA
+P00499,85.0,Other,Unknown,Urgent,5.0,0,Home,2025-07-15,0,SYNTHETIC_DEMO_DATA
+P00500,49.0,Female,Heart Disease,Emergency,8.0,1,Home,2025-10-03,0,SYNTHETIC_DEMO_DATA
+P00501,26.0,Female,Unknown,Urgent,1.0,0,Home,2025-04-10,0,SYNTHETIC_DEMO_DATA
+P00502,65.0,Female,Hypertension,Elective,2.0,0,Home,2025-07-08,0,SYNTHETIC_DEMO_DATA
+P00503,88.0,Female,Unknown,Emergency,4.0,1,Home,2025-07-21,0,SYNTHETIC_DEMO_DATA
+P00504,81.0,Female,Respiratory,Elective,3.0,1,Home,2025-03-06,0,SYNTHETIC_DEMO_DATA
+P00505,38.0,Male,Diabetes,Emergency,4.0,2,Home,2025-03-06,0,SYNTHETIC_DEMO_DATA
+P00506,51.0,Female,Unknown,Elective,5.0,0,Home,2025-07-25,0,SYNTHETIC_DEMO_DATA
+P00507,56.0,Male,Heart Disease,Elective,4.0,0,Home,2025-03-07,0,SYNTHETIC_DEMO_DATA
+P00508,36.0,Female,Diabetes,Emergency,7.0,1,Home,2025-12-13,0,SYNTHETIC_DEMO_DATA
+P00509,37.0,Male,Diabetes,Emergency,6.0,0,Home,2025-07-11,0,SYNTHETIC_DEMO_DATA
+P00510,35.0,Female,Respiratory,Elective,2.0,2,Rehabilitation,2025-09-15,0,SYNTHETIC_DEMO_DATA
+P00511,90.0,Male,Diabetes,Emergency,1.0,1,Home,2025-05-25,0,SYNTHETIC_DEMO_DATA
+P00512,72.0,Male,Hypertension,Urgent,2.0,1,Home,2025-04-20,0,SYNTHETIC_DEMO_DATA
+P00513,79.0,Female,Diabetes,Elective,1.0,0,Home,2025-06-27,0,SYNTHETIC_DEMO_DATA
+P00514,77.0,Male,Hypertension,Elective,4.0,1,Home,2025-09-17,0,SYNTHETIC_DEMO_DATA
+P00515,88.0,Female,Hypertension,Emergency,4.0,0,Home,2025-05-26,0,SYNTHETIC_DEMO_DATA
+P00516,25.0,Female,Heart Disease,Elective,3.0,1,Home,2025-04-14,0,SYNTHETIC_DEMO_DATA
+P00517,82.0,Male,Hypertension,Urgent,5.0,0,Home,2025-02-22,0,SYNTHETIC_DEMO_DATA
+P00518,22.0,Male,Diabetes,Emergency,15.0,1,Home,2025-07-18,0,SYNTHETIC_DEMO_DATA
+P00519,52.0,Female,Heart Disease,Emergency,3.0,1,Home,2025-09-06,0,SYNTHETIC_DEMO_DATA
+P00520,61.0,Female,Hypertension,Emergency,4.0,1,Home,2025-07-12,0,SYNTHETIC_DEMO_DATA
+P00521,44.0,Male,Respiratory,Emergency,4.0,0,Home,2025-04-04,0,SYNTHETIC_DEMO_DATA
+P00522,28.0,Male,Diabetes,Elective,2.0,0,Home,2025-04-01,0,SYNTHETIC_DEMO_DATA
+P00523,32.0,Other,Diabetes,Emergency,5.0,0,Home,2025-05-18,0,SYNTHETIC_DEMO_DATA
+P00524,78.0,Male,Hypertension,Elective,3.0,1,Home,2025-05-07,0,SYNTHETIC_DEMO_DATA
+P00525,41.0,Male,Hypertension,Emergency,2.0,2,Home,2025-03-16,0,SYNTHETIC_DEMO_DATA
+P00526,40.0,Female,Hypertension,Emergency,2.0,1,Home,2025-12-10,0,SYNTHETIC_DEMO_DATA
+P00527,85.0,Male,Unknown,Emergency,7.0,0,Home,2025-05-01,0,SYNTHETIC_DEMO_DATA
+P00528,28.0,Female,Hypertension,Urgent,5.0,1,Home,2025-04-02,0,SYNTHETIC_DEMO_DATA
+P00529,84.0,Male,Heart Disease,Elective,2.0,1,Home,2025-08-10,0,SYNTHETIC_DEMO_DATA
+P00530,85.0,Female,Heart Disease,Emergency,5.0,0,Rehabilitation,2025-10-20,0,SYNTHETIC_DEMO_DATA
+P00531,61.0,Male,Diabetes,Elective,4.0,0,Home,2025-06-19,0,SYNTHETIC_DEMO_DATA
+P00532,30.0,Male,Heart Disease,Emergency,4.0,0,Home,2025-09-01,0,SYNTHETIC_DEMO_DATA
+P00533,29.0,Male,Hypertension,Emergency,2.0,2,Home,2025-02-04,0,SYNTHETIC_DEMO_DATA
+P00534,38.0,Male,Hypertension,Emergency,2.0,1,Rehabilitation,2025-07-14,0,SYNTHETIC_DEMO_DATA
+P00535,60.0,Female,Diabetes,Urgent,3.0,1,Home,2025-01-25,0,SYNTHETIC_DEMO_DATA
+P00536,29.0,Male,Respiratory,Elective,2.0,0,Home,2025-02-20,0,SYNTHETIC_DEMO_DATA
+P00537,51.0,Female,Unknown,Elective,2.0,0,Rehabilitation,2025-08-05,0,SYNTHETIC_DEMO_DATA
+P00538,26.0,Female,Diabetes,Emergency,1.0,0,Home,2025-03-16,0,SYNTHETIC_DEMO_DATA
+P00539,57.0,Female,Heart Disease,Emergency,1.0,0,Home,2025-01-14,1,SYNTHETIC_DEMO_DATA
+P00540,19.0,Female,Respiratory,Elective,3.0,0,Home,2025-03-07,0,SYNTHETIC_DEMO_DATA
+P00541,69.0,Female,Hypertension,Emergency,8.0,0,Home,2025-10-10,0,SYNTHETIC_DEMO_DATA
+P00542,22.0,Male,Respiratory,Urgent,6.0,0,Home,2025-08-03,0,SYNTHETIC_DEMO_DATA
+P00543,32.0,Male,Heart Disease,Elective,10.0,0,Home,2025-05-20,0,SYNTHETIC_DEMO_DATA
+P00544,30.0,Male,Unknown,Emergency,2.0,2,Home,2025-12-22,0,SYNTHETIC_DEMO_DATA
+P00545,78.0,Female,Unknown,Elective,6.0,0,Home,2025-05-21,0,SYNTHETIC_DEMO_DATA
+P00546,21.0,Female,Diabetes,Urgent,3.0,0,Home,2025-11-17,0,SYNTHETIC_DEMO_DATA
+P00547,49.0,Female,Hypertension,Emergency,2.0,1,Rehabilitation,2025-05-06,0,SYNTHETIC_DEMO_DATA
+P00548,61.0,Male,Heart Disease,Elective,7.0,0,Home,2025-01-10,0,SYNTHETIC_DEMO_DATA
+P00549,55.0,Male,Diabetes,Urgent,3.0,3,Home,2025-02-10,0,SYNTHETIC_DEMO_DATA
+P00550,54.0,Female,Hypertension,Emergency,1.0,0,Home,2025-04-10,0,SYNTHETIC_DEMO_DATA
+P00551,76.0,Male,Unknown,Urgent,6.0,1,Home,2025-03-10,0,SYNTHETIC_DEMO_DATA
+P00552,46.0,Female,Diabetes,Emergency,5.0,1,Home,2025-02-27,0,SYNTHETIC_DEMO_DATA
+P00553,78.0,Female,Hypertension,Elective,4.0,0,Home,2025-05-20,0,SYNTHETIC_DEMO_DATA
+P00554,41.0,Female,Unknown,Elective,1.0,0,Home,2025-12-23,0,SYNTHETIC_DEMO_DATA
+P00555,89.0,Female,Hypertension,Elective,4.0,0,Home,2025-03-15,0,SYNTHETIC_DEMO_DATA
+P00556,54.0,Male,Hypertension,Elective,9.0,0,Rehabilitation,2025-03-27,0,SYNTHETIC_DEMO_DATA
+P00557,71.0,Male,Unknown,Elective,5.0,1,Home,2025-12-30,0,SYNTHETIC_DEMO_DATA
+P00558,81.0,Female,Hypertension,Emergency,1.0,0,Home,2025-03-15,0,SYNTHETIC_DEMO_DATA
+P00559,75.0,Male,Diabetes,Emergency,5.0,1,Home,2025-10-31,0,SYNTHETIC_DEMO_DATA
+P00560,80.0,Male,Diabetes,Emergency,5.0,1,Home,2025-08-15,1,SYNTHETIC_DEMO_DATA
+P00561,57.0,Male,Unknown,Elective,6.0,2,Home,2025-12-05,0,SYNTHETIC_DEMO_DATA
+P00562,21.0,Male,Hypertension,Emergency,5.0,1,Home,2025-07-23,0,SYNTHETIC_DEMO_DATA
+P00563,53.0,Female,Heart Disease,Emergency,2.0,0,Rehabilitation,2025-08-05,0,SYNTHETIC_DEMO_DATA
+P00564,31.0,Male,Diabetes,Urgent,4.0,3,Home,2025-03-24,0,SYNTHETIC_DEMO_DATA
+P00565,82.0,Female,Hypertension,Emergency,3.0,2,Rehabilitation,2025-07-29,1,SYNTHETIC_DEMO_DATA
+P00566,35.0,Male,Unknown,Emergency,4.0,0,Rehabilitation,2025-09-02,0,SYNTHETIC_DEMO_DATA
+P00567,34.0,Female,Heart Disease,Emergency,7.0,0,Home,2025-12-27,0,SYNTHETIC_DEMO_DATA
+P00568,36.0,Male,Unknown,Emergency,2.0,1,Rehabilitation,2025-02-05,0,SYNTHETIC_DEMO_DATA
+P00569,64.0,Female,Hypertension,Elective,11.0,0,Home,2025-02-27,0,SYNTHETIC_DEMO_DATA
+P00570,59.0,Female,Heart Disease,Emergency,5.0,0,Home,2025-01-08,0,SYNTHETIC_DEMO_DATA
+P00571,87.0,Male,Unknown,Emergency,6.0,1,Home,2025-10-16,0,SYNTHETIC_DEMO_DATA
+P00572,48.0,Male,Hypertension,Urgent,6.0,4,Home,2025-01-31,0,SYNTHETIC_DEMO_DATA
+P00573,38.0,Female,Hypertension,Urgent,5.0,1,Home,2025-12-01,0,SYNTHETIC_DEMO_DATA
+P00574,21.0,Male,Unknown,Elective,5.0,1,Other facility,2025-05-14,0,SYNTHETIC_DEMO_DATA
+P00575,18.0,Male,Hypertension,Urgent,1.0,2,Home,2025-04-16,0,SYNTHETIC_DEMO_DATA
+P00576,45.0,Female,Heart Disease,Urgent,6.0,1,Home,2025-12-22,0,SYNTHETIC_DEMO_DATA
+P00577,85.0,Male,Unknown,Emergency,2.0,0,Home,2025-09-20,0,SYNTHETIC_DEMO_DATA
+P00578,56.0,Female,Diabetes,Elective,3.0,0,Home,2025-07-19,0,SYNTHETIC_DEMO_DATA
+P00579,83.0,Male,Hypertension,Elective,5.0,0,Home,2025-11-21,0,SYNTHETIC_DEMO_DATA
+P00580,25.0,Female,Diabetes,Emergency,7.0,2,Home,2025-10-03,1,SYNTHETIC_DEMO_DATA
+P00581,24.0,Female,Hypertension,Emergency,2.0,1,Other facility,2025-08-21,0,SYNTHETIC_DEMO_DATA
+P00582,78.0,Male,Diabetes,Emergency,3.0,1,Home,2025-04-28,0,SYNTHETIC_DEMO_DATA
+P00583,25.0,Male,Respiratory,Elective,3.0,1,Home,2025-12-26,0,SYNTHETIC_DEMO_DATA
+P00584,21.0,Male,Diabetes,Elective,4.0,1,Home,2025-09-20,1,SYNTHETIC_DEMO_DATA
+P00585,47.0,Male,Respiratory,Elective,3.0,1,Home,2025-12-12,0,SYNTHETIC_DEMO_DATA
+P00586,85.0,Male,Hypertension,Emergency,5.0,0,Other facility,2025-12-19,0,SYNTHETIC_DEMO_DATA
+P00587,68.0,Male,Hypertension,Emergency,1.0,1,Home,2025-07-20,0,SYNTHETIC_DEMO_DATA
+P00588,25.0,Male,Unknown,Emergency,3.0,0,Home,2025-05-11,0,SYNTHETIC_DEMO_DATA
+P00589,79.0,Female,Respiratory,Elective,10.0,1,Home,2025-12-12,0,SYNTHETIC_DEMO_DATA
+P00590,79.0,Female,Hypertension,Urgent,3.0,0,Rehabilitation,2025-12-31,0,SYNTHETIC_DEMO_DATA
+P00591,76.0,Female,Hypertension,Urgent,5.0,0,Home,2025-02-14,0,SYNTHETIC_DEMO_DATA
+P00592,83.0,Male,Unknown,Urgent,7.0,1,Home,2025-08-22,0,SYNTHETIC_DEMO_DATA
+P00593,35.0,Female,Heart Disease,Urgent,5.0,0,Home,2025-08-08,0,SYNTHETIC_DEMO_DATA
+P00594,89.0,Female,Diabetes,Urgent,12.0,0,Home,2025-10-01,0,SYNTHETIC_DEMO_DATA
+P00595,41.0,Male,Unknown,Emergency,4.0,0,Home,2025-12-23,1,SYNTHETIC_DEMO_DATA
+P00596,76.0,Female,Hypertension,Emergency,5.0,1,Home,2025-04-03,0,SYNTHETIC_DEMO_DATA
+P00597,60.0,Female,Diabetes,Emergency,4.0,0,Home,2025-12-23,0,SYNTHETIC_DEMO_DATA
+P00598,74.0,Male,Heart Disease,Emergency,9.0,0,Other facility,2025-08-23,0,SYNTHETIC_DEMO_DATA
+P00599,63.0,Male,Diabetes,Emergency,3.0,0,Home,2025-01-31,0,SYNTHETIC_DEMO_DATA
+P00600,64.0,Female,Hypertension,Emergency,12.0,0,Rehabilitation,2025-07-06,0,SYNTHETIC_DEMO_DATA
+P00601,62.0,Female,Respiratory,Urgent,2.0,2,Home,2025-02-18,0,SYNTHETIC_DEMO_DATA
+P00602,74.0,Female,Diabetes,Emergency,10.0,0,Home,2025-12-16,0,SYNTHETIC_DEMO_DATA
+P00603,71.0,Male,Unknown,Urgent,2.0,0,Home,2025-10-06,0,SYNTHETIC_DEMO_DATA
+P00604,27.0,Male,Unknown,Elective,6.0,0,Home,2025-11-27,0,SYNTHETIC_DEMO_DATA
+P00605,78.0,Female,Heart Disease,Elective,4.0,1,Home,2025-08-08,0,SYNTHETIC_DEMO_DATA
+P00606,57.0,Male,Respiratory,Elective,7.0,2,Home,2025-05-25,0,SYNTHETIC_DEMO_DATA
+P00607,41.0,Female,Respiratory,Emergency,5.0,1,Home,2025-06-06,0,SYNTHETIC_DEMO_DATA
+P00608,55.0,Female,Unknown,Elective,6.0,0,Home,2025-12-12,0,SYNTHETIC_DEMO_DATA
+P00609,88.0,Other,Hypertension,Emergency,2.0,1,Home,2025-02-25,0,SYNTHETIC_DEMO_DATA
+P00610,80.0,Female,Diabetes,Urgent,1.0,1,Rehabilitation,2025-11-19,0,SYNTHETIC_DEMO_DATA
+P00611,78.0,Female,Heart Disease,Emergency,1.0,0,Home,2025-06-04,0,SYNTHETIC_DEMO_DATA
+P00612,51.0,Female,Heart Disease,Emergency,1.0,1,Home,2025-08-04,0,SYNTHETIC_DEMO_DATA
+P00613,75.0,Male,Diabetes,Elective,2.0,1,Home,2025-09-01,0,SYNTHETIC_DEMO_DATA
+P00614,46.0,Male,Heart Disease,Elective,2.0,0,Home,2025-01-30,0,SYNTHETIC_DEMO_DATA
+P00615,68.0,Other,Diabetes,Emergency,2.0,0,Home,2025-02-24,0,SYNTHETIC_DEMO_DATA
+P00616,64.0,Female,Unknown,Elective,4.0,1,Home,2025-02-28,0,SYNTHETIC_DEMO_DATA
+P00617,36.0,Female,Hypertension,Emergency,2.0,1,Home,2025-10-12,0,SYNTHETIC_DEMO_DATA
+P00618,37.0,Male,Diabetes,Elective,2.0,0,Home,2025-01-29,0,SYNTHETIC_DEMO_DATA
+P00619,22.0,Female,Diabetes,Emergency,3.0,0,Home,2025-08-11,0,SYNTHETIC_DEMO_DATA
+P00620,28.0,Male,Hypertension,Emergency,7.0,0,Home,2025-02-09,0,SYNTHETIC_DEMO_DATA
+P00621,49.0,Male,Hypertension,Emergency,3.0,1,Other facility,2025-10-08,0,SYNTHETIC_DEMO_DATA
+P00622,52.0,Female,Diabetes,Emergency,4.0,1,Home,2025-12-23,1,SYNTHETIC_DEMO_DATA
+P00623,30.0,Male,Hypertension,Emergency,4.0,0,Home,2025-06-01,0,SYNTHETIC_DEMO_DATA
+P00624,48.0,Female,Diabetes,Emergency,2.0,2,Home,2025-03-19,1,SYNTHETIC_DEMO_DATA
+P00625,62.0,Female,Hypertension,Emergency,3.0,1,Home,2025-06-12,0,SYNTHETIC_DEMO_DATA
+P00626,34.0,Male,Hypertension,Emergency,2.0,1,Home,2025-09-10,1,SYNTHETIC_DEMO_DATA
+P00627,42.0,Male,Hypertension,Elective,7.0,1,Home,2025-09-23,1,SYNTHETIC_DEMO_DATA
+P00628,44.0,Male,Hypertension,Emergency,6.0,4,Home,2025-08-21,0,SYNTHETIC_DEMO_DATA
+P00629,54.0,Male,Diabetes,Elective,2.0,1,Home,2025-08-01,0,SYNTHETIC_DEMO_DATA
+P00630,44.0,Other,Diabetes,Urgent,3.0,0,Home,2025-08-19,0,SYNTHETIC_DEMO_DATA
+P00631,71.0,Other,Diabetes,Emergency,5.0,0,Other facility,2025-03-21,0,SYNTHETIC_DEMO_DATA
+P00632,41.0,Male,Respiratory,Urgent,5.0,0,Home,2025-03-17,0,SYNTHETIC_DEMO_DATA
+P00633,49.0,Female,Unknown,Emergency,5.0,2,Home,2025-12-06,0,SYNTHETIC_DEMO_DATA
+P00634,45.0,Male,Unknown,Emergency,2.0,0,Home,2025-07-31,0,SYNTHETIC_DEMO_DATA
+P00635,31.0,Male,Heart Disease,Elective,10.0,1,Home,2025-11-11,0,SYNTHETIC_DEMO_DATA
+P00636,68.0,Female,Heart Disease,Elective,2.0,2,Home,2025-08-17,0,SYNTHETIC_DEMO_DATA
+P00637,35.0,Female,Hypertension,Urgent,2.0,0,Other facility,2025-06-16,0,SYNTHETIC_DEMO_DATA
+P00638,39.0,Female,Respiratory,Emergency,1.0,0,Home,2025-07-28,0,SYNTHETIC_DEMO_DATA
+P00639,75.0,Female,Respiratory,Elective,3.0,0,Home,2025-09-10,0,SYNTHETIC_DEMO_DATA
+P00640,87.0,Male,Unknown,Emergency,8.0,0,Home,2025-03-09,1,SYNTHETIC_DEMO_DATA
+P00641,66.0,Female,Unknown,Emergency,5.0,0,Home,2025-06-18,0,SYNTHETIC_DEMO_DATA
+P00642,84.0,Male,Hypertension,Emergency,3.0,0,Home,2025-09-21,1,SYNTHETIC_DEMO_DATA
+P00643,80.0,Male,Respiratory,Urgent,6.0,0,Other facility,2025-02-01,0,SYNTHETIC_DEMO_DATA
+P00644,53.0,Male,Unknown,Emergency,8.0,0,Home,2025-01-27,0,SYNTHETIC_DEMO_DATA
+P00645,74.0,Female,Hypertension,Urgent,6.0,1,Home,2025-02-28,0,SYNTHETIC_DEMO_DATA
+P00646,41.0,Female,Unknown,Elective,1.0,1,Home,2025-08-04,0,SYNTHETIC_DEMO_DATA
+P00647,51.0,Male,Diabetes,Elective,6.0,0,Home,2025-03-29,0,SYNTHETIC_DEMO_DATA
+P00648,57.0,Male,Unknown,Elective,5.0,0,Home,2025-06-09,0,SYNTHETIC_DEMO_DATA
+P00649,88.0,Male,Respiratory,Urgent,2.0,1,Home,2025-02-18,0,SYNTHETIC_DEMO_DATA
+P00650,79.0,Male,Diabetes,Emergency,4.0,0,Home,2025-04-02,0,SYNTHETIC_DEMO_DATA
+P00651,53.0,Female,Respiratory,Emergency,8.0,0,Home,2025-01-07,0,SYNTHETIC_DEMO_DATA
+P00652,65.0,Male,Diabetes,Elective,2.0,1,Home,2025-10-22,0,SYNTHETIC_DEMO_DATA
+P00653,32.0,Female,Respiratory,Emergency,7.0,0,Rehabilitation,2025-06-20,0,SYNTHETIC_DEMO_DATA
+P00654,76.0,Female,Respiratory,Emergency,5.0,1,Home,2025-03-06,0,SYNTHETIC_DEMO_DATA
+P00655,58.0,Male,Heart Disease,Emergency,1.0,0,Home,2025-07-12,0,SYNTHETIC_DEMO_DATA
+P00656,56.0,Female,Unknown,Emergency,4.0,1,Home,2025-12-07,0,SYNTHETIC_DEMO_DATA
+P00657,73.0,Female,Diabetes,Emergency,4.0,0,Home,2025-10-29,0,SYNTHETIC_DEMO_DATA
+P00658,64.0,Female,Hypertension,Emergency,3.0,0,Home,2025-11-19,0,SYNTHETIC_DEMO_DATA
+P00659,23.0,Female,Hypertension,Urgent,5.0,0,Home,2025-05-29,0,SYNTHETIC_DEMO_DATA
+P00660,39.0,Male,Diabetes,Emergency,3.0,2,Home,2025-05-12,0,SYNTHETIC_DEMO_DATA
+P00661,30.0,Female,Hypertension,Urgent,14.0,0,Home,2025-04-26,0,SYNTHETIC_DEMO_DATA
+P00662,71.0,Male,Hypertension,Urgent,3.0,1,Home,2025-04-22,1,SYNTHETIC_DEMO_DATA
+P00663,20.0,Male,Hypertension,Emergency,2.0,0,Home,2025-12-02,0,SYNTHETIC_DEMO_DATA
+P00664,32.0,Female,Hypertension,Elective,6.0,1,Rehabilitation,2025-02-20,0,SYNTHETIC_DEMO_DATA
+P00665,61.0,Female,Unknown,Elective,3.0,1,Home,2025-11-07,0,SYNTHETIC_DEMO_DATA
+P00666,68.0,Male,Hypertension,Elective,3.0,0,Home,2025-12-01,0,SYNTHETIC_DEMO_DATA
+P00667,54.0,Male,Unknown,Emergency,3.0,2,Home,2025-11-05,0,SYNTHETIC_DEMO_DATA
+P00668,80.0,Male,Hypertension,Emergency,6.0,0,Home,2025-08-18,0,SYNTHETIC_DEMO_DATA
+P00669,85.0,Male,Hypertension,Emergency,2.0,1,Home,2025-11-09,1,SYNTHETIC_DEMO_DATA
+P00670,27.0,Female,Heart Disease,Elective,7.0,0,Home,2025-01-12,1,SYNTHETIC_DEMO_DATA
+P00671,87.0,Female,Hypertension,Urgent,5.0,1,Rehabilitation,2025-10-26,0,SYNTHETIC_DEMO_DATA
+P00672,54.0,Male,Hypertension,Elective,11.0,0,Home,2025-07-06,0,SYNTHETIC_DEMO_DATA
+P00673,64.0,Female,Heart Disease,Elective,4.0,0,Home,2025-12-16,0,SYNTHETIC_DEMO_DATA
+P00674,24.0,Male,Diabetes,Urgent,2.0,1,Home,2025-02-01,0,SYNTHETIC_DEMO_DATA
+P00675,63.0,Male,Hypertension,Elective,4.0,2,Home,2025-12-06,0,SYNTHETIC_DEMO_DATA
+P00676,70.0,Male,Heart Disease,Emergency,5.0,1,Home,2025-07-29,0,SYNTHETIC_DEMO_DATA
+P00677,60.0,Female,Hypertension,Urgent,8.0,0,Home,2025-02-07,0,SYNTHETIC_DEMO_DATA
+P00678,24.0,Female,Unknown,Emergency,2.0,2,Home,2025-07-05,0,SYNTHETIC_DEMO_DATA
+P00679,56.0,Female,Hypertension,Emergency,1.0,0,Home,2025-01-14,0,SYNTHETIC_DEMO_DATA
+P00680,86.0,Female,Unknown,Elective,4.0,0,Home,2025-01-31,0,SYNTHETIC_DEMO_DATA
+P00681,70.0,Male,Respiratory,Urgent,11.0,1,Home,2025-07-14,0,SYNTHETIC_DEMO_DATA
+P00682,28.0,Female,Unknown,Emergency,6.0,1,Home,2025-10-25,0,SYNTHETIC_DEMO_DATA
+P00683,88.0,Female,Unknown,Elective,6.0,2,Home,2025-02-09,0,SYNTHETIC_DEMO_DATA
+P00684,87.0,Female,Diabetes,Emergency,1.0,0,Home,2025-04-06,1,SYNTHETIC_DEMO_DATA
+P00685,30.0,Female,Heart Disease,Emergency,4.0,1,Home,2025-05-23,0,SYNTHETIC_DEMO_DATA
+P00686,76.0,Male,Diabetes,Emergency,8.0,0,Home,2025-07-17,0,SYNTHETIC_DEMO_DATA
+P00687,47.0,Female,Unknown,Elective,5.0,0,Home,2025-01-01,0,SYNTHETIC_DEMO_DATA
+P00688,61.0,Other,Heart Disease,Urgent,1.0,0,Home,2025-08-22,0,SYNTHETIC_DEMO_DATA
+P00689,50.0,Female,Hypertension,Emergency,4.0,1,Home,2025-07-01,0,SYNTHETIC_DEMO_DATA
+P00690,75.0,Male,Unknown,Emergency,6.0,0,Home,2025-12-18,0,SYNTHETIC_DEMO_DATA
+P00691,90.0,Female,Diabetes,Emergency,3.0,1,Other facility,2025-04-20,0,SYNTHETIC_DEMO_DATA
+P00692,76.0,Female,Heart Disease,Emergency,2.0,0,Other facility,2025-06-30,0,SYNTHETIC_DEMO_DATA
+P00693,85.0,Male,Respiratory,Elective,7.0,2,Home,2025-01-30,0,SYNTHETIC_DEMO_DATA
+P00694,87.0,Male,Diabetes,Elective,3.0,1,Home,2025-12-01,1,SYNTHETIC_DEMO_DATA
+P00695,24.0,Male,Heart Disease,Elective,5.0,0,Home,2025-11-01,0,SYNTHETIC_DEMO_DATA
+P00696,36.0,Female,Unknown,Emergency,4.0,2,Home,2025-05-10,0,SYNTHETIC_DEMO_DATA
+P00697,70.0,Female,Diabetes,Elective,3.0,0,Home,2025-06-18,0,SYNTHETIC_DEMO_DATA
+P00698,61.0,Male,Heart Disease,Emergency,12.0,0,Home,2025-11-09,0,SYNTHETIC_DEMO_DATA
+P00699,21.0,Female,Hypertension,Emergency,2.0,0,Home,2025-04-18,0,SYNTHETIC_DEMO_DATA
+P00700,24.0,Male,Respiratory,Urgent,4.0,2,Home,2025-03-28,0,SYNTHETIC_DEMO_DATA
+P00701,55.0,Male,Diabetes,Elective,4.0,0,Home,2025-03-30,0,SYNTHETIC_DEMO_DATA
+P00702,62.0,Male,Unknown,Urgent,4.0,0,Home,2025-09-16,0,SYNTHETIC_DEMO_DATA
+P00703,30.0,Male,Unknown,Urgent,12.0,0,Home,2025-03-19,0,SYNTHETIC_DEMO_DATA
+P00704,30.0,Male,Diabetes,Elective,6.0,1,Rehabilitation,2025-02-02,0,SYNTHETIC_DEMO_DATA
+P00705,27.0,Female,Hypertension,Urgent,3.0,0,Home,2025-03-02,0,SYNTHETIC_DEMO_DATA
+P00706,59.0,Female,Heart Disease,Emergency,9.0,2,Home,2025-12-26,0,SYNTHETIC_DEMO_DATA
+P00707,18.0,Male,Respiratory,Emergency,6.0,0,Home,2025-11-15,0,SYNTHETIC_DEMO_DATA
+P00708,59.0,Female,Hypertension,Emergency,3.0,0,Home,2025-12-15,0,SYNTHETIC_DEMO_DATA
+P00709,52.0,Female,Diabetes,Emergency,8.0,0,Home,2025-04-12,0,SYNTHETIC_DEMO_DATA
+P00710,52.0,Female,Diabetes,Emergency,1.0,1,Home,2025-06-11,0,SYNTHETIC_DEMO_DATA
+P00711,67.0,Male,Unknown,Emergency,1.0,0,Other facility,2025-06-29,0,SYNTHETIC_DEMO_DATA
+P00712,56.0,Male,Hypertension,Elective,1.0,0,Home,2025-07-11,0,SYNTHETIC_DEMO_DATA
+P00713,71.0,Male,Unknown,Elective,1.0,1,Home,2025-01-10,0,SYNTHETIC_DEMO_DATA
+P00714,73.0,Female,Heart Disease,Elective,8.0,1,Home,2025-08-07,1,SYNTHETIC_DEMO_DATA
+P00715,85.0,Female,Unknown,Emergency,4.0,2,Other facility,2025-01-15,1,SYNTHETIC_DEMO_DATA
+P00716,76.0,Male,Diabetes,Elective,1.0,1,Home,2025-04-11,0,SYNTHETIC_DEMO_DATA
+P00717,55.0,Female,Diabetes,Emergency,4.0,0,Other facility,2025-04-17,1,SYNTHETIC_DEMO_DATA
+P00718,53.0,Male,Unknown,Emergency,7.0,0,Home,2025-09-04,0,SYNTHETIC_DEMO_DATA
+P00719,35.0,Male,Unknown,Emergency,2.0,0,Home,2025-11-24,0,SYNTHETIC_DEMO_DATA
+P00720,61.0,Female,Hypertension,Emergency,3.0,0,Rehabilitation,2025-09-12,0,SYNTHETIC_DEMO_DATA
+P00721,28.0,Female,Hypertension,Emergency,13.0,0,Home,2025-06-08,0,SYNTHETIC_DEMO_DATA
+P00722,85.0,Female,Hypertension,Urgent,3.0,0,Home,2025-07-11,0,SYNTHETIC_DEMO_DATA
+P00723,79.0,Male,Hypertension,Elective,1.0,0,Other facility,2025-07-07,0,SYNTHETIC_DEMO_DATA
+P00724,26.0,Male,Diabetes,Elective,2.0,0,Home,2025-02-23,0,SYNTHETIC_DEMO_DATA
+P00725,75.0,Female,Unknown,Emergency,1.0,1,Home,2025-12-16,0,SYNTHETIC_DEMO_DATA
+P00726,26.0,Male,Hypertension,Urgent,6.0,1,Rehabilitation,2025-12-02,0,SYNTHETIC_DEMO_DATA
+P00727,70.0,Female,Respiratory,Elective,2.0,2,Rehabilitation,2025-03-29,0,SYNTHETIC_DEMO_DATA
+P00728,24.0,Female,Diabetes,Emergency,2.0,1,Other facility,2025-02-11,0,SYNTHETIC_DEMO_DATA
+P00729,53.0,Male,Diabetes,Elective,13.0,1,Rehabilitation,2025-03-02,0,SYNTHETIC_DEMO_DATA
+P00730,66.0,Female,Respiratory,Elective,1.0,0,Home,2025-08-18,0,SYNTHETIC_DEMO_DATA
+P00731,71.0,Female,Hypertension,Emergency,1.0,1,Rehabilitation,2025-01-11,0,SYNTHETIC_DEMO_DATA
+P00732,48.0,Male,Respiratory,Emergency,2.0,0,Home,2025-02-07,0,SYNTHETIC_DEMO_DATA
+P00733,54.0,Female,Diabetes,Elective,7.0,0,Home,2025-08-25,0,SYNTHETIC_DEMO_DATA
+P00734,74.0,Male,Unknown,Emergency,5.0,0,Home,2025-02-23,0,SYNTHETIC_DEMO_DATA
+P00735,33.0,Female,Respiratory,Emergency,2.0,0,Home,2025-01-26,0,SYNTHETIC_DEMO_DATA
+P00736,66.0,Female,Unknown,Emergency,2.0,1,Home,2025-01-08,0,SYNTHETIC_DEMO_DATA
+P00737,71.0,Female,Diabetes,Urgent,5.0,0,Rehabilitation,2025-09-15,0,SYNTHETIC_DEMO_DATA
+P00738,42.0,Female,Hypertension,Emergency,4.0,1,Home,2025-05-13,0,SYNTHETIC_DEMO_DATA
+P00739,71.0,Female,Hypertension,Emergency,3.0,0,Home,2025-04-14,0,SYNTHETIC_DEMO_DATA
+P00740,83.0,Female,Heart Disease,Emergency,5.0,2,Home,2025-08-22,1,SYNTHETIC_DEMO_DATA
+P00741,77.0,Male,Hypertension,Urgent,1.0,0,Home,2025-03-04,0,SYNTHETIC_DEMO_DATA
+P00742,73.0,Female,Diabetes,Elective,2.0,2,Home,2025-07-10,0,SYNTHETIC_DEMO_DATA
+P00743,64.0,Female,Hypertension,Urgent,6.0,0,Home,2025-06-26,0,SYNTHETIC_DEMO_DATA
+P00744,37.0,Female,Hypertension,Emergency,5.0,0,Home,2025-09-04,0,SYNTHETIC_DEMO_DATA
+P00745,76.0,Female,Hypertension,Emergency,4.0,2,Home,2025-08-16,0,SYNTHETIC_DEMO_DATA
+P00746,44.0,Female,Diabetes,Elective,13.0,0,Home,2025-09-04,1,SYNTHETIC_DEMO_DATA
+P00747,56.0,Male,Hypertension,Emergency,6.0,2,Home,2025-03-19,0,SYNTHETIC_DEMO_DATA
+P00748,40.0,Female,Heart Disease,Urgent,2.0,1,Home,2025-02-21,1,SYNTHETIC_DEMO_DATA
+P00749,40.0,Male,Hypertension,Urgent,2.0,0,Home,2025-07-14,0,SYNTHETIC_DEMO_DATA
+P00750,29.0,Male,Hypertension,Emergency,5.0,1,Home,2025-01-21,0,SYNTHETIC_DEMO_DATA
+P00751,88.0,Female,Heart Disease,Urgent,8.0,1,Home,2025-06-15,0,SYNTHETIC_DEMO_DATA
+P00752,28.0,Female,Respiratory,Elective,1.0,0,Home,2025-08-17,0,SYNTHETIC_DEMO_DATA
+P00753,24.0,Female,Hypertension,Emergency,5.0,0,Home,2025-10-27,0,SYNTHETIC_DEMO_DATA
+P00754,86.0,Male,Heart Disease,Elective,3.0,1,Home,2025-08-27,0,SYNTHETIC_DEMO_DATA
+P00755,58.0,Female,Unknown,Emergency,4.0,1,Home,2025-12-30,0,SYNTHETIC_DEMO_DATA
+P00756,49.0,Male,Heart Disease,Urgent,1.0,0,Home,2025-07-23,0,SYNTHETIC_DEMO_DATA
+P00757,71.0,Male,Unknown,Emergency,8.0,1,Home,2025-06-12,0,SYNTHETIC_DEMO_DATA
+P00758,45.0,Male,Respiratory,Emergency,9.0,1,Home,2025-03-31,0,SYNTHETIC_DEMO_DATA
+P00759,27.0,Male,Diabetes,Elective,6.0,0,Rehabilitation,2025-09-03,0,SYNTHETIC_DEMO_DATA
+P00760,71.0,Other,Hypertension,Emergency,11.0,2,Home,2025-10-23,0,SYNTHETIC_DEMO_DATA
+P00761,30.0,Female,Respiratory,Emergency,3.0,0,Home,2025-04-28,0,SYNTHETIC_DEMO_DATA
+P00762,58.0,Female,Unknown,Elective,4.0,0,Rehabilitation,2025-01-28,0,SYNTHETIC_DEMO_DATA
+P00763,87.0,Female,Hypertension,Emergency,6.0,1,Home,2025-01-04,0,SYNTHETIC_DEMO_DATA
+P00764,86.0,Male,Diabetes,Emergency,5.0,1,Home,2025-08-19,0,SYNTHETIC_DEMO_DATA
+P00765,44.0,Male,Heart Disease,Emergency,3.0,1,Rehabilitation,2025-08-31,0,SYNTHETIC_DEMO_DATA
+P00766,74.0,Male,Diabetes,Emergency,3.0,1,Home,2025-02-13,1,SYNTHETIC_DEMO_DATA
+P00767,62.0,Female,Respiratory,Emergency,9.0,0,Rehabilitation,2025-01-09,0,SYNTHETIC_DEMO_DATA
+P00768,52.0,Male,Heart Disease,Elective,4.0,1,Home,2025-08-27,0,SYNTHETIC_DEMO_DATA
+P00769,28.0,Male,Respiratory,Urgent,8.0,0,Home,2025-05-26,0,SYNTHETIC_DEMO_DATA
+P00770,45.0,Male,Unknown,Emergency,4.0,2,Home,2025-06-02,0,SYNTHETIC_DEMO_DATA
+P00771,65.0,Male,Heart Disease,Urgent,8.0,1,Home,2025-04-06,0,SYNTHETIC_DEMO_DATA
+P00772,90.0,Female,Heart Disease,Elective,4.0,1,Other facility,2025-09-20,0,SYNTHETIC_DEMO_DATA
+P00773,18.0,Female,Respiratory,Elective,6.0,0,Home,2025-09-29,0,SYNTHETIC_DEMO_DATA
+P00774,70.0,Male,Unknown,Elective,2.0,0,Home,2025-01-20,0,SYNTHETIC_DEMO_DATA
+P00775,79.0,Female,Unknown,Elective,4.0,0,Home,2025-02-02,0,SYNTHETIC_DEMO_DATA
+P00776,87.0,Female,Diabetes,Urgent,2.0,0,Home,2025-07-22,0,SYNTHETIC_DEMO_DATA
+P00777,48.0,Female,Heart Disease,Elective,3.0,0,Home,2025-08-09,0,SYNTHETIC_DEMO_DATA
+P00778,26.0,Female,Diabetes,Elective,3.0,1,Home,2025-02-22,0,SYNTHETIC_DEMO_DATA
+P00779,37.0,Male,Unknown,Emergency,3.0,0,Home,2025-02-27,0,SYNTHETIC_DEMO_DATA
+P00780,80.0,Male,Heart Disease,Emergency,7.0,3,Rehabilitation,2025-09-07,0,SYNTHETIC_DEMO_DATA
+P00781,82.0,Female,Hypertension,Elective,3.0,0,Home,2025-06-15,1,SYNTHETIC_DEMO_DATA
+P00782,64.0,Female,Diabetes,Emergency,4.0,1,Home,2025-02-13,0,SYNTHETIC_DEMO_DATA
+P00783,26.0,Female,Hypertension,Emergency,8.0,0,Home,2025-08-11,0,SYNTHETIC_DEMO_DATA
+P00784,26.0,Male,Respiratory,Emergency,6.0,2,Home,2025-01-27,0,SYNTHETIC_DEMO_DATA
+P00785,52.0,Male,Diabetes,Emergency,1.0,0,Home,2025-03-26,0,SYNTHETIC_DEMO_DATA
+P00786,60.0,Male,Diabetes,Elective,1.0,1,Home,2025-09-18,0,SYNTHETIC_DEMO_DATA
+P00787,20.0,Female,Unknown,Elective,5.0,1,Home,2025-03-23,0,SYNTHETIC_DEMO_DATA
+P00788,68.0,Female,Respiratory,Emergency,3.0,0,Rehabilitation,2025-01-24,0,SYNTHETIC_DEMO_DATA
+P00789,57.0,Female,Diabetes,Emergency,1.0,0,Rehabilitation,2025-12-17,0,SYNTHETIC_DEMO_DATA
+P00790,18.0,Male,Hypertension,Emergency,2.0,3,Other facility,2025-03-23,0,SYNTHETIC_DEMO_DATA
+P00791,24.0,Female,Unknown,Emergency,5.0,2,Rehabilitation,2025-07-07,0,SYNTHETIC_DEMO_DATA
+P00792,51.0,Male,Respiratory,Elective,3.0,1,Home,2025-10-29,0,SYNTHETIC_DEMO_DATA
+P00793,70.0,Male,Heart Disease,Elective,4.0,0,Home,2025-12-28,0,SYNTHETIC_DEMO_DATA
+P00794,78.0,Female,Hypertension,Elective,4.0,0,Rehabilitation,2025-10-23,0,SYNTHETIC_DEMO_DATA
+P00795,49.0,Female,Hypertension,Elective,2.0,0,Rehabilitation,2025-05-04,0,SYNTHETIC_DEMO_DATA
+P00796,39.0,Female,Diabetes,Urgent,4.0,2,Other facility,2025-11-08,0,SYNTHETIC_DEMO_DATA
+P00797,88.0,Female,Respiratory,Elective,1.0,1,Home,2025-01-05,0,SYNTHETIC_DEMO_DATA
+P00798,51.0,Female,Diabetes,Elective,2.0,0,Home,2025-04-30,0,SYNTHETIC_DEMO_DATA
+P00799,41.0,Male,Diabetes,Emergency,6.0,0,Other facility,2025-03-14,0,SYNTHETIC_DEMO_DATA
+P00800,50.0,Female,Respiratory,Emergency,1.0,0,Other facility,2025-07-12,1,SYNTHETIC_DEMO_DATA
+P00801,18.0,Female,Unknown,Urgent,4.0,0,Home,2025-11-22,0,SYNTHETIC_DEMO_DATA
+P00802,40.0,Male,Respiratory,Emergency,3.0,0,Rehabilitation,2025-10-10,0,SYNTHETIC_DEMO_DATA
+P00803,55.0,Male,Hypertension,Emergency,3.0,0,Home,2025-12-31,0,SYNTHETIC_DEMO_DATA
+P00804,85.0,Female,Heart Disease,Urgent,7.0,0,Other facility,2025-02-19,0,SYNTHETIC_DEMO_DATA
+P00805,71.0,Male,Hypertension,Elective,8.0,1,Home,2025-10-02,0,SYNTHETIC_DEMO_DATA
+P00806,75.0,Male,Hypertension,Emergency,2.0,0,Rehabilitation,2025-09-22,0,SYNTHETIC_DEMO_DATA
+P00807,57.0,Male,Heart Disease,Emergency,3.0,1,Home,2025-06-16,0,SYNTHETIC_DEMO_DATA
+P00808,26.0,Male,Hypertension,Emergency,1.0,0,Home,2025-02-05,0,SYNTHETIC_DEMO_DATA
+P00809,46.0,Female,Heart Disease,Elective,6.0,0,Home,2025-02-08,0,SYNTHETIC_DEMO_DATA
+P00810,90.0,Male,Unknown,Emergency,4.0,1,Home,2025-11-30,0,SYNTHETIC_DEMO_DATA
+P00811,21.0,Female,Unknown,Urgent,1.0,1,Home,2025-04-18,1,SYNTHETIC_DEMO_DATA
+P00812,82.0,Male,Diabetes,Urgent,2.0,0,Other facility,2025-08-21,0,SYNTHETIC_DEMO_DATA
+P00813,67.0,Male,Hypertension,Elective,1.0,0,Home,2025-12-12,0,SYNTHETIC_DEMO_DATA
+P00814,38.0,Female,Diabetes,Elective,2.0,0,Rehabilitation,2025-06-30,0,SYNTHETIC_DEMO_DATA
+P00815,74.0,Female,Hypertension,Emergency,1.0,0,Home,2025-03-18,0,SYNTHETIC_DEMO_DATA
+P00816,79.0,Male,Hypertension,Emergency,9.0,0,Home,2025-06-26,0,SYNTHETIC_DEMO_DATA
+P00817,21.0,Male,Diabetes,Elective,2.0,0,Home,2025-03-25,0,SYNTHETIC_DEMO_DATA
+P00818,25.0,Female,Respiratory,Emergency,4.0,1,Home,2025-03-08,0,SYNTHETIC_DEMO_DATA
+P00819,66.0,Male,Heart Disease,Emergency,5.0,0,Home,2025-10-24,0,SYNTHETIC_DEMO_DATA
+P00820,90.0,Male,Unknown,Emergency,8.0,1,Home,2025-05-07,0,SYNTHETIC_DEMO_DATA
+P00821,19.0,Male,Diabetes,Emergency,4.0,3,Rehabilitation,2025-09-07,0,SYNTHETIC_DEMO_DATA
+P00822,66.0,Female,Diabetes,Emergency,3.0,0,Home,2025-09-23,0,SYNTHETIC_DEMO_DATA
+P00823,27.0,Female,Hypertension,Elective,4.0,1,Other facility,2025-07-20,0,SYNTHETIC_DEMO_DATA
+P00824,65.0,Male,Diabetes,Urgent,2.0,1,Home,2025-07-17,0,SYNTHETIC_DEMO_DATA
+P00825,63.0,Female,Hypertension,Elective,2.0,0,Home,2025-03-07,0,SYNTHETIC_DEMO_DATA
+P00826,24.0,Male,Unknown,Urgent,3.0,0,Home,2025-07-13,0,SYNTHETIC_DEMO_DATA
+P00827,67.0,Female,Diabetes,Emergency,1.0,0,Home,2025-10-02,1,SYNTHETIC_DEMO_DATA
+P00828,83.0,Male,Diabetes,Urgent,2.0,0,Home,2025-03-13,0,SYNTHETIC_DEMO_DATA
+P00829,81.0,Female,Heart Disease,Elective,3.0,1,Home,2025-03-26,0,SYNTHETIC_DEMO_DATA
+P00830,20.0,Female,Heart Disease,Emergency,12.0,2,Home,2025-09-09,0,SYNTHETIC_DEMO_DATA
+P00831,35.0,Male,Heart Disease,Urgent,8.0,1,Home,2025-12-25,0,SYNTHETIC_DEMO_DATA
+P00832,35.0,Male,Hypertension,Emergency,5.0,0,Home,2025-05-24,0,SYNTHETIC_DEMO_DATA
+P00833,51.0,Male,Unknown,Emergency,7.0,0,Home,2025-10-30,0,SYNTHETIC_DEMO_DATA
+P00834,28.0,Male,Diabetes,Emergency,2.0,2,Home,2025-03-08,1,SYNTHETIC_DEMO_DATA
+P00835,80.0,Male,Hypertension,Emergency,4.0,1,Other facility,2025-07-27,1,SYNTHETIC_DEMO_DATA
+P00836,74.0,Male,Respiratory,Emergency,6.0,1,Home,2025-12-11,0,SYNTHETIC_DEMO_DATA
+P00837,77.0,Female,Unknown,Elective,2.0,1,Home,2025-06-11,0,SYNTHETIC_DEMO_DATA
+P00838,32.0,Male,Hypertension,Urgent,1.0,2,Home,2025-07-04,0,SYNTHETIC_DEMO_DATA
+P00839,19.0,Male,Heart Disease,Emergency,5.0,1,Home,2025-02-26,0,SYNTHETIC_DEMO_DATA
+P00840,84.0,Female,Diabetes,Elective,1.0,1,Home,2025-07-12,1,SYNTHETIC_DEMO_DATA
+P00841,39.0,Female,Diabetes,Emergency,5.0,1,Other facility,2025-08-02,0,SYNTHETIC_DEMO_DATA
+P00842,65.0,Male,Diabetes,Urgent,8.0,0,Home,2025-12-25,0,SYNTHETIC_DEMO_DATA
+P00843,84.0,Female,Respiratory,Emergency,2.0,0,Home,2025-03-15,0,SYNTHETIC_DEMO_DATA
+P00844,20.0,Male,Hypertension,Emergency,2.0,0,Home,2025-05-14,0,SYNTHETIC_DEMO_DATA
+P00845,18.0,Other,Respiratory,Elective,7.0,0,Home,2025-08-25,0,SYNTHETIC_DEMO_DATA
+P00846,18.0,Male,Diabetes,Elective,4.0,1,Home,2025-12-11,0,SYNTHETIC_DEMO_DATA
+P00847,29.0,Female,Unknown,Elective,7.0,1,Home,2025-03-28,0,SYNTHETIC_DEMO_DATA
+P00848,21.0,Female,Unknown,Elective,3.0,1,Rehabilitation,2025-09-11,0,SYNTHETIC_DEMO_DATA
+P00849,77.0,Female,Diabetes,Elective,3.0,1,Home,2025-11-17,1,SYNTHETIC_DEMO_DATA
+P00850,62.0,Female,Diabetes,Emergency,4.0,2,Home,2025-08-20,0,SYNTHETIC_DEMO_DATA
+P00851,89.0,Male,Diabetes,Emergency,10.0,0,Home,2025-06-05,0,SYNTHETIC_DEMO_DATA
+P00852,76.0,Male,Unknown,Emergency,6.0,0,Rehabilitation,2025-03-27,0,SYNTHETIC_DEMO_DATA
+P00853,88.0,Female,Hypertension,Emergency,4.0,1,Home,2025-04-16,0,SYNTHETIC_DEMO_DATA
+P00854,35.0,Female,Heart Disease,Emergency,4.0,1,Home,2025-01-19,0,SYNTHETIC_DEMO_DATA
+P00855,39.0,Male,Hypertension,Elective,3.0,0,Rehabilitation,2025-02-25,0,SYNTHETIC_DEMO_DATA
+P00856,80.0,Female,Respiratory,Emergency,3.0,2,Home,2025-06-09,0,SYNTHETIC_DEMO_DATA
+P00857,35.0,Male,Heart Disease,Elective,5.0,2,Rehabilitation,2025-02-21,0,SYNTHETIC_DEMO_DATA
+P00858,22.0,Female,Heart Disease,Elective,5.0,1,Home,2025-01-04,0,SYNTHETIC_DEMO_DATA
+P00859,66.0,Male,Unknown,Elective,2.0,1,Home,2025-09-10,0,SYNTHETIC_DEMO_DATA
+P00860,76.0,Female,Diabetes,Elective,4.0,0,Other facility,2025-01-26,0,SYNTHETIC_DEMO_DATA
+P00861,88.0,Male,Unknown,Emergency,2.0,0,Home,2025-02-21,1,SYNTHETIC_DEMO_DATA
+P00862,85.0,Female,Diabetes,Emergency,5.0,1,Home,2025-08-06,0,SYNTHETIC_DEMO_DATA
+P00863,26.0,Male,Hypertension,Elective,2.0,1,Home,2025-12-03,0,SYNTHETIC_DEMO_DATA
+P00864,74.0,Female,Unknown,Elective,3.0,0,Home,2025-09-22,0,SYNTHETIC_DEMO_DATA
+P00865,79.0,Female,Respiratory,Emergency,3.0,1,Rehabilitation,2025-01-12,1,SYNTHETIC_DEMO_DATA
+P00866,68.0,Male,Respiratory,Emergency,1.0,0,Home,2025-03-03,0,SYNTHETIC_DEMO_DATA
+P00867,77.0,Female,Hypertension,Elective,10.0,1,Rehabilitation,2025-09-28,0,SYNTHETIC_DEMO_DATA
+P00868,79.0,Female,Hypertension,Elective,4.0,0,Home,2025-09-25,1,SYNTHETIC_DEMO_DATA
+P00869,50.0,Female,Hypertension,Emergency,10.0,1,Home,2025-05-23,0,SYNTHETIC_DEMO_DATA
+P00870,20.0,Female,Heart Disease,Emergency,4.0,1,Home,2025-12-13,1,SYNTHETIC_DEMO_DATA
+P00871,51.0,Female,Hypertension,Urgent,6.0,0,Home,2025-11-21,0,SYNTHETIC_DEMO_DATA
+P00872,32.0,Male,Hypertension,Emergency,2.0,2,Rehabilitation,2025-09-29,0,SYNTHETIC_DEMO_DATA
+P00873,26.0,Female,Hypertension,Urgent,2.0,1,Home,2025-10-01,0,SYNTHETIC_DEMO_DATA
+P00874,27.0,Male,Hypertension,Emergency,4.0,3,Home,2025-10-14,0,SYNTHETIC_DEMO_DATA
+P00875,68.0,Male,Hypertension,Elective,10.0,0,Home,2025-02-24,0,SYNTHETIC_DEMO_DATA
+P00876,54.0,Female,Diabetes,Emergency,2.0,1,Home,2025-09-13,0,SYNTHETIC_DEMO_DATA
+P00877,57.0,Male,Unknown,Emergency,1.0,1,Rehabilitation,2025-12-10,0,SYNTHETIC_DEMO_DATA
+P00878,72.0,Male,Heart Disease,Urgent,7.0,0,Home,2025-03-24,0,SYNTHETIC_DEMO_DATA
+P00879,58.0,Male,Diabetes,Emergency,6.0,0,Home,2025-01-06,0,SYNTHETIC_DEMO_DATA
+P00880,63.0,Female,Respiratory,Urgent,3.0,0,Home,2025-05-12,0,SYNTHETIC_DEMO_DATA
+P00881,24.0,Female,Unknown,Emergency,13.0,0,Home,2025-04-09,0,SYNTHETIC_DEMO_DATA
+P00882,80.0,Female,Hypertension,Urgent,13.0,0,Other facility,2025-12-13,0,SYNTHETIC_DEMO_DATA
+P00883,50.0,Male,Diabetes,Urgent,1.0,1,Home,2025-06-12,0,SYNTHETIC_DEMO_DATA
+P00884,29.0,Other,Diabetes,Elective,2.0,2,Home,2025-08-30,0,SYNTHETIC_DEMO_DATA
+P00885,77.0,Male,Diabetes,Emergency,4.0,0,Home,2025-12-25,0,SYNTHETIC_DEMO_DATA
+P00886,71.0,Female,Respiratory,Elective,5.0,2,Home,2025-10-15,0,SYNTHETIC_DEMO_DATA
+P00887,21.0,Male,Unknown,Elective,4.0,2,Other facility,2025-10-01,0,SYNTHETIC_DEMO_DATA
+P00888,32.0,Female,Diabetes,Urgent,4.0,1,Home,2025-12-20,0,SYNTHETIC_DEMO_DATA
+P00889,19.0,Male,Respiratory,Emergency,2.0,1,Home,2025-09-09,0,SYNTHETIC_DEMO_DATA
+P00890,37.0,Female,Diabetes,Emergency,5.0,0,Home,2025-03-26,0,SYNTHETIC_DEMO_DATA
+P00891,25.0,Male,Heart Disease,Emergency,6.0,1,Other facility,2025-09-23,0,SYNTHETIC_DEMO_DATA
+P00892,69.0,Male,Respiratory,Elective,7.0,1,Other facility,2025-04-28,0,SYNTHETIC_DEMO_DATA
+P00893,56.0,Female,Hypertension,Urgent,1.0,1,Home,2025-05-01,0,SYNTHETIC_DEMO_DATA
+P00894,89.0,Female,Diabetes,Emergency,3.0,1,Home,2025-08-24,0,SYNTHETIC_DEMO_DATA
+P00895,72.0,Male,Heart Disease,Elective,3.0,0,Home,2025-04-26,0,SYNTHETIC_DEMO_DATA
+P00896,62.0,Female,Unknown,Urgent,1.0,0,Home,2025-01-09,0,SYNTHETIC_DEMO_DATA
+P00897,55.0,Male,Hypertension,Emergency,3.0,3,Home,2025-12-31,0,SYNTHETIC_DEMO_DATA
+P00898,21.0,Male,Diabetes,Emergency,2.0,0,Home,2025-07-28,0,SYNTHETIC_DEMO_DATA
+P00899,23.0,Male,Diabetes,Elective,1.0,0,Rehabilitation,2025-09-02,0,SYNTHETIC_DEMO_DATA
+P00900,62.0,Female,Heart Disease,Elective,6.0,1,Home,2025-10-23,0,SYNTHETIC_DEMO_DATA
+P00901,18.0,Female,Heart Disease,Emergency,3.0,0,Home,2025-08-20,0,SYNTHETIC_DEMO_DATA
+P00902,54.0,Female,Respiratory,Urgent,2.0,2,Home,2025-08-11,0,SYNTHETIC_DEMO_DATA
+P00903,33.0,Male,Respiratory,Elective,8.0,0,Home,2025-10-17,0,SYNTHETIC_DEMO_DATA
+P00904,82.0,Female,Unknown,Urgent,6.0,0,Home,2025-04-18,0,SYNTHETIC_DEMO_DATA
+P00905,51.0,Female,Unknown,Urgent,1.0,0,Home,2025-10-30,0,SYNTHETIC_DEMO_DATA
+P00906,69.0,Female,Hypertension,Urgent,5.0,0,Other facility,2025-09-22,0,SYNTHETIC_DEMO_DATA
+P00907,48.0,Male,Heart Disease,Elective,5.0,1,Home,2025-03-08,0,SYNTHETIC_DEMO_DATA
+P00908,30.0,Female,Hypertension,Emergency,3.0,3,Rehabilitation,2025-02-23,0,SYNTHETIC_DEMO_DATA
+P00909,45.0,Male,Hypertension,Elective,3.0,0,Home,2025-11-18,0,SYNTHETIC_DEMO_DATA
+P00910,24.0,Male,Unknown,Emergency,1.0,0,Home,2025-11-23,0,SYNTHETIC_DEMO_DATA
+P00911,74.0,Male,Respiratory,Elective,13.0,0,Home,2025-12-29,0,SYNTHETIC_DEMO_DATA
+P00912,31.0,Male,Unknown,Emergency,3.0,2,Rehabilitation,2025-02-06,1,SYNTHETIC_DEMO_DATA
+P00913,45.0,Male,Hypertension,Elective,5.0,0,Home,2025-11-23,0,SYNTHETIC_DEMO_DATA
+P00914,89.0,Male,Heart Disease,Emergency,3.0,0,Home,2025-11-12,0,SYNTHETIC_DEMO_DATA
+P00915,61.0,Female,Heart Disease,Emergency,2.0,0,Home,2025-10-08,0,SYNTHETIC_DEMO_DATA
+P00916,51.0,Male,Diabetes,Emergency,6.0,1,Home,2025-07-01,0,SYNTHETIC_DEMO_DATA
+P00917,57.0,Male,Hypertension,Elective,4.0,0,Home,2025-07-05,0,SYNTHETIC_DEMO_DATA
+P00918,75.0,Male,Heart Disease,Elective,3.0,0,Home,2025-06-06,0,SYNTHETIC_DEMO_DATA
+P00919,36.0,Male,Diabetes,Emergency,5.0,0,Home,2025-01-11,0,SYNTHETIC_DEMO_DATA
+P00920,64.0,Male,Unknown,Urgent,3.0,0,Rehabilitation,2025-07-02,0,SYNTHETIC_DEMO_DATA
+P00921,81.0,Male,Diabetes,Urgent,11.0,1,Home,2025-03-28,1,SYNTHETIC_DEMO_DATA
+P00922,59.0,Female,Diabetes,Emergency,6.0,1,Home,2025-03-15,0,SYNTHETIC_DEMO_DATA
+P00923,50.0,Female,Respiratory,Elective,5.0,0,Home,2025-01-21,1,SYNTHETIC_DEMO_DATA
+P00924,28.0,Female,Diabetes,Emergency,1.0,0,Home,2025-06-17,0,SYNTHETIC_DEMO_DATA
+P00925,36.0,Female,Unknown,Emergency,5.0,0,Other facility,2025-01-18,0,SYNTHETIC_DEMO_DATA
+P00926,87.0,Female,Respiratory,Elective,5.0,0,Home,2025-11-07,0,SYNTHETIC_DEMO_DATA
+P00927,57.0,Female,Diabetes,Emergency,2.0,0,Home,2025-11-21,0,SYNTHETIC_DEMO_DATA
+P00928,39.0,Female,Respiratory,Urgent,1.0,3,Rehabilitation,2025-10-20,0,SYNTHETIC_DEMO_DATA
+P00929,48.0,Male,Heart Disease,Urgent,6.0,1,Home,2025-04-20,0,SYNTHETIC_DEMO_DATA
+P00930,60.0,Female,Respiratory,Urgent,7.0,0,Home,2025-03-01,0,SYNTHETIC_DEMO_DATA
+P00931,57.0,Male,Unknown,Elective,2.0,0,Home,2025-07-04,0,SYNTHETIC_DEMO_DATA
+P00932,69.0,Male,Respiratory,Elective,2.0,1,Home,2025-09-03,0,SYNTHETIC_DEMO_DATA
+P00933,36.0,Female,Heart Disease,Urgent,4.0,0,Home,2025-01-08,0,SYNTHETIC_DEMO_DATA
+P00934,65.0,Female,Hypertension,Emergency,3.0,0,Home,2025-11-09,1,SYNTHETIC_DEMO_DATA
+P00935,50.0,Female,Respiratory,Emergency,1.0,1,Home,2025-06-10,0,SYNTHETIC_DEMO_DATA
+P00936,86.0,Male,Unknown,Elective,2.0,3,Home,2025-10-27,0,SYNTHETIC_DEMO_DATA
+P00937,29.0,Female,Heart Disease,Emergency,5.0,0,Other facility,2025-01-29,0,SYNTHETIC_DEMO_DATA
+P00938,28.0,Male,Respiratory,Emergency,2.0,1,Home,2025-06-05,1,SYNTHETIC_DEMO_DATA
+P00939,51.0,Male,Hypertension,Emergency,7.0,1,Home,2025-06-17,0,SYNTHETIC_DEMO_DATA
+P00940,55.0,Male,Respiratory,Elective,5.0,0,Home,2025-01-18,0,SYNTHETIC_DEMO_DATA
+P00941,68.0,Female,Unknown,Emergency,5.0,0,Home,2025-09-16,0,SYNTHETIC_DEMO_DATA
+P00942,47.0,Female,Diabetes,Emergency,4.0,0,Home,2025-12-06,0,SYNTHETIC_DEMO_DATA
+P00943,84.0,Female,Diabetes,Emergency,2.0,1,Home,2025-07-17,0,SYNTHETIC_DEMO_DATA
+P00944,52.0,Female,Heart Disease,Emergency,6.0,1,Rehabilitation,2025-05-25,0,SYNTHETIC_DEMO_DATA
+P00945,27.0,Female,Heart Disease,Urgent,2.0,0,Home,2025-08-21,0,SYNTHETIC_DEMO_DATA
+P00946,26.0,Male,Heart Disease,Emergency,7.0,0,Rehabilitation,2025-05-12,0,SYNTHETIC_DEMO_DATA
+P00947,89.0,Male,Diabetes,Elective,10.0,0,Home,2025-05-12,0,SYNTHETIC_DEMO_DATA
+P00948,27.0,Male,Hypertension,Elective,4.0,0,Home,2025-10-05,0,SYNTHETIC_DEMO_DATA
+P00949,87.0,Male,Heart Disease,Emergency,9.0,0,Home,2025-08-04,0,SYNTHETIC_DEMO_DATA
+P00950,38.0,Female,Heart Disease,Urgent,2.0,0,Home,2025-04-07,0,SYNTHETIC_DEMO_DATA
+P00951,24.0,Male,Respiratory,Elective,5.0,0,Home,2025-05-29,0,SYNTHETIC_DEMO_DATA
+P00952,40.0,Male,Respiratory,Elective,4.0,1,Home,2025-11-01,0,SYNTHETIC_DEMO_DATA
+P00953,62.0,Male,Heart Disease,Emergency,6.0,0,Home,2025-07-12,0,SYNTHETIC_DEMO_DATA
+P00954,49.0,Male,Respiratory,Emergency,1.0,0,Home,2025-01-28,0,SYNTHETIC_DEMO_DATA
+P00955,75.0,Female,Heart Disease,Urgent,6.0,1,Home,2025-11-09,0,SYNTHETIC_DEMO_DATA
+P00956,62.0,Female,Heart Disease,Elective,2.0,0,Home,2025-09-28,0,SYNTHETIC_DEMO_DATA
+P00957,47.0,Female,Heart Disease,Urgent,4.0,0,Home,2025-04-08,0,SYNTHETIC_DEMO_DATA
+P00958,64.0,Female,Diabetes,Urgent,12.0,2,Home,2025-12-19,0,SYNTHETIC_DEMO_DATA
+P00959,88.0,Male,Hypertension,Emergency,5.0,1,Home,2025-12-14,0,SYNTHETIC_DEMO_DATA
+P00960,48.0,Female,Heart Disease,Elective,5.0,1,Home,2025-12-30,0,SYNTHETIC_DEMO_DATA
+P00961,29.0,Male,Unknown,Emergency,5.0,1,Rehabilitation,2025-05-18,0,SYNTHETIC_DEMO_DATA
+P00962,47.0,Male,Respiratory,Elective,8.0,1,Home,2025-12-04,0,SYNTHETIC_DEMO_DATA
+P00963,79.0,Female,Diabetes,Emergency,6.0,0,Home,2025-10-22,0,SYNTHETIC_DEMO_DATA
+P00964,33.0,Female,Heart Disease,Emergency,5.0,2,Home,2025-11-14,0,SYNTHETIC_DEMO_DATA
+P00965,87.0,Male,Diabetes,Elective,4.0,1,Home,2025-07-19,0,SYNTHETIC_DEMO_DATA
+P00966,60.0,Male,Respiratory,Elective,4.0,0,Rehabilitation,2025-04-12,1,SYNTHETIC_DEMO_DATA
+P00967,61.0,Female,Unknown,Elective,4.0,1,Home,2025-03-24,0,SYNTHETIC_DEMO_DATA
+P00968,41.0,Female,Heart Disease,Emergency,1.0,0,Other facility,2025-12-19,0,SYNTHETIC_DEMO_DATA
+P00969,85.0,Male,Heart Disease,Emergency,5.0,1,Rehabilitation,2025-07-03,0,SYNTHETIC_DEMO_DATA
+P00970,20.0,Female,Unknown,Urgent,2.0,0,Home,2025-12-05,0,SYNTHETIC_DEMO_DATA
+P00971,39.0,Male,Hypertension,Emergency,3.0,0,Home,2025-07-22,0,SYNTHETIC_DEMO_DATA
+P00972,48.0,Female,Unknown,Emergency,7.0,1,Home,2025-07-15,0,SYNTHETIC_DEMO_DATA
+P00973,52.0,Female,Respiratory,Elective,4.0,0,Home,2025-01-27,0,SYNTHETIC_DEMO_DATA
+P00974,52.0,Male,Heart Disease,Emergency,3.0,1,Home,2025-05-27,1,SYNTHETIC_DEMO_DATA
+P00975,28.0,Male,Hypertension,Elective,4.0,0,Home,2025-07-22,0,SYNTHETIC_DEMO_DATA
+P00976,34.0,Male,Diabetes,Emergency,3.0,2,Home,2025-02-09,0,SYNTHETIC_DEMO_DATA
+P00977,24.0,Female,Diabetes,Urgent,12.0,2,Home,2025-03-01,0,SYNTHETIC_DEMO_DATA
+P00978,59.0,Other,Diabetes,Urgent,11.0,2,Home,2025-08-04,0,SYNTHETIC_DEMO_DATA
+P00979,43.0,Female,Hypertension,Urgent,11.0,1,Home,2025-04-01,0,SYNTHETIC_DEMO_DATA
+P00980,59.0,Female,Unknown,Elective,5.0,2,Other facility,2025-09-13,0,SYNTHETIC_DEMO_DATA
+P00981,61.0,Female,Heart Disease,Emergency,2.0,3,Home,2025-06-18,0,SYNTHETIC_DEMO_DATA
+P00982,69.0,Female,Hypertension,Elective,7.0,0,Home,2025-05-28,0,SYNTHETIC_DEMO_DATA
+P00983,57.0,Male,Diabetes,Urgent,3.0,1,Other facility,2025-02-12,0,SYNTHETIC_DEMO_DATA
+P00984,65.0,Female,Hypertension,Elective,7.0,1,Home,2025-05-29,0,SYNTHETIC_DEMO_DATA
+P00985,60.0,Male,Unknown,Elective,2.0,1,Home,2025-07-17,0,SYNTHETIC_DEMO_DATA
+P00986,65.0,Female,Hypertension,Elective,5.0,1,Home,2025-07-29,0,SYNTHETIC_DEMO_DATA
+P00987,63.0,Other,Respiratory,Elective,8.0,1,Home,2025-04-09,1,SYNTHETIC_DEMO_DATA
+P00988,41.0,Female,Unknown,Elective,3.0,0,Rehabilitation,2025-01-11,1,SYNTHETIC_DEMO_DATA
+P00989,35.0,Male,Diabetes,Emergency,3.0,1,Home,2025-12-08,0,SYNTHETIC_DEMO_DATA
+P00990,75.0,Female,Heart Disease,Elective,1.0,1,Home,2025-12-16,0,SYNTHETIC_DEMO_DATA
+P00991,43.0,Female,Unknown,Elective,2.0,0,Home,2025-11-27,0,SYNTHETIC_DEMO_DATA
+P00992,58.0,Male,Hypertension,Emergency,5.0,0,Home,2025-04-16,0,SYNTHETIC_DEMO_DATA
+P00993,32.0,Male,Diabetes,Urgent,5.0,2,Home,2025-08-08,0,SYNTHETIC_DEMO_DATA
+P00994,49.0,Male,Unknown,Elective,6.0,0,Home,2025-02-21,0,SYNTHETIC_DEMO_DATA
+P00995,56.0,Female,Unknown,Emergency,1.0,0,Home,2025-11-27,0,SYNTHETIC_DEMO_DATA
+P00996,63.0,Male,Heart Disease,Urgent,3.0,1,Home,2025-01-03,1,SYNTHETIC_DEMO_DATA
+P00997,56.0,Male,Heart Disease,Elective,1.0,0,Home,2025-06-21,0,SYNTHETIC_DEMO_DATA
+P00998,44.0,Male,Diabetes,Elective,4.0,0,Rehabilitation,2025-11-09,1,SYNTHETIC_DEMO_DATA
+P00999,88.0,Female,Unknown,Emergency,1.0,0,Home,2025-09-22,0,SYNTHETIC_DEMO_DATA
+P01000,55.0,Male,Heart Disease,Urgent,1.0,0,Home,2025-11-12,0,SYNTHETIC_DEMO_DATA
